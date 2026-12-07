@@ -133,14 +133,14 @@ router.post('/admin/members', authMiddleware, (req, res) => {
   if (!b.name) return res.status(400).json({ error: 'Imię jest wymagane' });
 
   db.prepare(`
-    INSERT INTO members (id, name, role_pl, role_en, bio_pl, bio_en, custom_tags, socials, photo_url, sort_order, assignments, is_active, show_photo, updated_at)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
+    INSERT INTO members (id, name, role_pl, role_en, bio_pl, bio_en, custom_tags, socials, photo_url, sort_order, assignments, is_active, show_photo, profile_enabled, updated_at)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, datetime('now'))
   `).run(
     id, b.name, b.role_pl || '', b.role_en || '', b.bio_pl || '', b.bio_en || '',
     JSON.stringify(parseBodyJson(b.custom_tags, [])),
     JSON.stringify(parseBodyJson(b.socials, [])),
     b.photo_url || '',
-    b.sort_order ?? 999, JSON.stringify(parseBodyJson(b.assignments, [])), b.is_active === false ? 0 : 1, b.show_photo === false ? 0 : 1
+    b.sort_order ?? 999, JSON.stringify(parseBodyJson(b.assignments, [])), b.is_active === false ? 0 : 1, b.show_photo === false ? 0 : 1, b.profile_enabled === true ? 1 : 0
   );
   syncTeamIds();
   res.status(201).json({ id });
@@ -149,14 +149,14 @@ router.post('/admin/members', authMiddleware, (req, res) => {
 router.put('/admin/members/:id', authMiddleware, (req, res) => {
   const b = req.body;
   const result = db.prepare(`
-    UPDATE members SET name=?, role_pl=?, role_en=?, bio_pl=?, bio_en=?, custom_tags=?, socials=?, photo_url=?, sort_order=?, assignments=?, is_active=?, show_photo=?, updated_at=datetime('now')
+    UPDATE members SET name=?, role_pl=?, role_en=?, bio_pl=?, bio_en=?, custom_tags=?, socials=?, photo_url=?, sort_order=?, assignments=?, is_active=?, show_photo=?, profile_enabled=COALESCE(?,profile_enabled), updated_at=datetime('now')
     WHERE id=?
   `).run(
     b.name, b.role_pl || '', b.role_en || '', b.bio_pl || '', b.bio_en || '',
     JSON.stringify(parseBodyJson(b.custom_tags, [])),
     JSON.stringify(parseBodyJson(b.socials, [])),
     b.photo_url || '',
-    b.sort_order ?? 999, JSON.stringify(parseBodyJson(b.assignments, [])), b.is_active === false ? 0 : 1, b.show_photo === false ? 0 : 1,
+    b.sort_order ?? 999, JSON.stringify(parseBodyJson(b.assignments, [])), b.is_active === false ? 0 : 1, b.show_photo === false ? 0 : 1, typeof b.profile_enabled==='boolean' ? Number(b.profile_enabled) : null,
     req.params.id
   );
   if (result.changes === 0) return res.status(404).json({ error: 'Not found' });

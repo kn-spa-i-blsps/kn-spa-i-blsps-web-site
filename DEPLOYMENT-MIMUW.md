@@ -1,5 +1,7 @@
-# KN SPA redesigned production website
+# KN SPA production snapshot — 2026-12-07
 
-The redesigned website is served at the domain root. The former /test route redirects to /. Admin edits are saved in SQLite and rendered into the public website. All public media are stored in Cloudinary.
+Snapshot copied from the live MIMUW server to the Test branch. The website and admin panel run from knspa-web-source; Apache uses gateway.cgi to forward requests to the local Node service. Public media are hosted on Cloudinary.
 
-Private environment configuration, credentials, database files and contact messages are deliberately excluded from GitHub backups. For a full private recovery use the protected server database backup. Public website data is exported in content-snapshot/website.json.
+content-snapshot/ contains current public website data, including published member profiles, selected portrait URLs, projects, published articles and partners. Unpublished biographies, unpublished social links, inactive members, unpublished articles, credentials, environment files, databases, sessions and contact messages are excluded. A full private database backup must be kept separately on the server; these public JSON exports are not an automatic database restore.
+
+The snapshot includes the mobile language switch, current project wording, editable member profiles and social icons, uniform portrait frames with project/club placeholders, and fitted photo previews inside articles and galleries. Article thumbnails and team portraits keep their usual navigation. Photo previews have arrows and an X close control, without additional zoom.

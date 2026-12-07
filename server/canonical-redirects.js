@@ -24,6 +24,8 @@ export function canonicalTarget(path,search=''){
   const target=article?'/aktualnosci/'+encodeURIComponent(article):findId('projects','bluespark')?'/projekty/bluespark':null;
   return target?withSearch(target,search):null;
  }
+ const memberRoute=clean.match(/^\/zespol\/([^/]+)$/i);
+ if(memberRoute){const id=findId('members',memberRoute[1]," AND is_active=1 AND profile_enabled=1 AND length(trim(coalesce(bio_pl,'')))>0");return id?withSearch('/zespol/'+encodeURIComponent(id),search):null;}
  const route=clean.match(/^\/(projekty|project|aktualnosci|news|member)\/([^/]+)$/i);
  if(route){
   const kind=route[1].toLowerCase(),isMember=kind==='member',isNews=kind==='news'||kind==='aktualnosci';

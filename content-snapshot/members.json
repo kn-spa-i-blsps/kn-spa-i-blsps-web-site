@@ -2,451 +2,721 @@
   {
     "id": "jan-mikolajczyk",
     "name": "Jan Mikołajczyk",
-    "role": {
-      "pl": "Prezes",
-      "en": "President"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Prezes",
+    "role_en": "President",
+    "bio_pl": "Nazywam się Jasiek, studiuję Lotnictwo i Kosmonautykę na Politechnice Warszawskiej oraz Fizykę na Uniwersytecie Warszawskim. W roku 2024/2025, będąc na pierwszym roku obu moich kierunków, założyłem KN SPA, aby móc dalej rozwijać tworzony przeze mnie od liceum projekt budowy drona arktycznego, obecnie zwany Snow’s Eye. Po utworzeniu koła, zorientowałem się, że mając w bliskim otoczeniu wielkie zasoby bardzo zdolnych studentów oraz wybitnych naukowców pracujących na uczelniach, grzechem byłoby nie skorzystać z maksimum możliwości i nie rozwinąć koła w coś więcej niż przestrzeń dla jednego projektu. Zainicjowałem więc dwa następne projekty działające obecnie w kole, Blue Spark oraz Hawk Eye. Dodatkowo zdecydowałem się poszerzyć działalność dronową, co doprowadziło nas do obecnego stanu 4 projektów. Pełnię teraz rolę lidera projektu Hawk Eye, Snow’s Eye oraz sekcji dronowej, w projekcie Blue Spark jestem elektronikiem i prezesem całego koła. Poza kołem pracuję w firmie Creotech Instruments. Biorę tam udział w projektach realizowanych między innymi dla NATO oraz Europejskiej Agencji Kosmicznej. Interesuję się robieniem rzeczy, które działają, rozwiązują problemy oraz mają wartość naukową. Staram się udowodnić, że projekty studenckie mogą mieć sens i nie muszą być odgrzewaniem starego już zbadanego tematu. Prowadziłem badania terenowe w Arktyce, mam też na koncie kilka publikacji konferencyjnych, a w przygotowaniu publikacje w czasopismach naukowych. Lubię też nurkowanie, latanie samolotem, bieganie, a najbardziej to siedzenie nad jeziorem.",
+    "bio_en": "My name is Jasiek. I study Aerospace Engineering at Warsaw University of Technology and Physics at the University of Warsaw. In the 2024/2025 academic year, while in the first year of both programmes, I founded KN SPA to continue developing an Arctic drone project I had been working on since high school, now known as Snow’s Eye. After founding the club, I realised that, surrounded by so many talented students and outstanding university researchers, it would be a shame not to make the most of this potential and grow the club beyond a single project. I therefore initiated two more projects that are now running within the club: BlueSpark and Hawk Eye. I also decided to expand our drone activities, which brought us to our current total of four projects. I now lead Hawk Eye, Snow’s Eye and the drone section, work on electronics for BlueSpark, and serve as president of the club. Outside the club, I work at Creotech Instruments, where I contribute to projects for organisations including NATO and the European Space Agency. I am interested in building things that work, solve problems and have scientific value. I try to show that student projects can be meaningful and do not have to revisit topics that have already been thoroughly studied. I have conducted field research in the Arctic and have several conference publications, with journal papers in preparation. I also enjoy diving, flying planes and running, but most of all, sitting by a lake.",
+    "socials": "[]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571365/kn-spa-i-blsps/members/jan-mikolajczyk-profile-20261206.jpg",
+    "sort_order": 0,
+    "assignments": "[{\"group\":\"zarzad\",\"role_pl\":\"Prezes\",\"role_en\":\"President\"},{\"group\":\"bluespark\",\"role_pl\":\"Lider projektu · Konstrukcja\",\"role_en\":\"Project Lead · Mechanical Design\"},{\"group\":\"snows-eye\",\"role_pl\":\"Lider projektu\",\"role_en\":\"Project Lead\"},{\"group\":\"musc\",\"role_pl\":\"Lider sekcji architektury systemów i algorytmów sterowania\",\"role_en\":\"Systems Architecture and Control Algorithms Lead\"},{\"group\":\"flysearch\",\"role_pl\":\"Lider projektu · Elektronika\",\"role_en\":\"Project Lead · Electronics\"},{\"group\":\"hawk-eye\",\"role_pl\":\"Lider zespołu software\",\"role_en\":\"Software Team Lead\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "maria-ancerowicz",
     "name": "Maria Ancerowicz",
-    "role": {
-      "pl": "Wiceprezes",
-      "en": "Vice President"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Wiceprezes",
+    "role_en": "Vice President",
+    "bio_pl": "Jestem studentką zarządzania na Wydziale Zarządzania Uniwersytetu Warszawskiego. W KN SPA pełnię funkcję wiceprezeski i stoję na czele Business Teamu, który kształtuje wizerunek koła oraz buduje jego relacje z otoczeniem. Kieruję pracą zespołu i czuwam nad spójną komunikacją naszych projektów: od mediów społecznościowych i materiałów promocyjnych, przez stoiska na targach, po współpracę z partnerami biznesowymi i instytucjami. Koordynowałam wyjazdy koła na międzynarodowe zawody i konferencje, w tym start na RoboSub w Stanach Zjednoczonych, odpowiadając za logistykę, pozyskanie finansowania i relacjonowanie naszych sukcesów. Wiedzę z zakresu marketingu rozwijam również zawodowo, w technologicznym startupie ResQuant. Pasjonują mnie nowe technologie, a największą satysfakcję daje mi przekładanie złożonych rozwiązań inżynierskich na historie, które zaciekawią każdego odbiorcę.",
+    "bio_en": "I am a Management student at the Faculty of Management, University of Warsaw. At KN SPA, I serve as Vice President and head the Business Team, which shapes the club’s image and builds its relationships with the wider world. I lead the team and oversee consistent communication across all our projects, from social media and promotional materials to trade-show stands and partnerships with companies and institutions. I have coordinated the club’s trips to international competitions and conferences, including our appearance at RoboSub in the United States, taking charge of logistics, fundraising and sharing our successes with the public. I further develop my marketing expertise professionally at the technology startup ResQuant. I am passionate about new technologies, and I find the greatest satisfaction in turning complex engineering into stories that capture any audience’s curiosity.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/maria-ancerowicz-323847392?utm_source=share_via&utm_content=profile&utm_medium=member_ios\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136038/kn-spa-i-blsps/members/maria-ancerowicz-profile-20261201.jpg",
+    "sort_order": 1,
+    "assignments": "[{\"group\":\"zarzad\",\"role_pl\":\"Wiceprezes\",\"role_en\":\"Vice President\"},{\"group\":\"business\",\"role_pl\":\"Business Team Lead\",\"role_en\":\"Business Team Lead\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "maciej-domagalski",
     "name": "Maciej Domagalski",
-    "role": {
-      "pl": "Wiceprezes",
-      "en": "Vice President"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Wiceprezes",
+    "role_en": "Vice President",
+    "bio_pl": "Jestem studentem III roku Energetyki na Wydziale Mechanicznym Energetyki i Lotnictwa PW. W kole działam od wiosny 2025, obecnie jako wiceprezes i lider projektu Hawk Eye – drona stratosferycznego. Od strony inżynierskiej odpowiadam za projektowanie CAD, konstrukcję oraz analizy wytrzymałościowe, przepływowe, badania i testy. Zbudowaliśmy i przetestowaliśmy pierwszy płatowiec oraz gondolę z elektroniką, sprawdzoną w kriogenicznym tunelu aerodynamicznym. Projekt zdobył III nagrodę w konkursie Siemens Tech Innovators, był prezentowany na Drone World Expo i na żywo w TVP. Obecnie konstruujemy kolejny, udoskonalony płatowiec, w którym wykorzystujemy wnioski z dotychczasowych testów – wielkimi krokami zbliżamy się do stratosfery. Jako lider koordynuję też pracę zespołu, planuję budżet i przygotowuję wnioski grantowe. Prywatnie lubię sport, grę na instrumentach i konstruowanie ciekawych wynalazków.",
+    "bio_en": "I'm a third-year Power Engineering student at the Faculty of Power and Aeronautical Engineering, Warsaw University of Technology. I joined the club in spring 2025 and now serve as Vice-President and lead of Hawk Eye, our stratospheric drone project. On the engineering side, I'm responsible for CAD design, structures, structural and flow analyses, as well as research and testing. We have built and tested our first airframe and an electronics gondola validated in a cryogenic wind tunnel. The project won 3rd prize in Siemens Tech Innovators and was shown at Drone World Expo and live on Polish national TV (TVP). We are now building our next, improved airframe based on lessons from previous tests, and we are rapidly closing in on the stratosphere. As project lead, I also coordinate the team, plan the budget and prepare grant applications. In my free time I enjoy sports, playing musical instruments and building interesting inventions.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/maciej-domagalski\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136037/kn-spa-i-blsps/members/maciej-domagalski-profile-20261201.jpg",
+    "sort_order": 2,
+    "assignments": "[{\"group\":\"zarzad\",\"role_pl\":\"Wiceprezes\",\"role_en\":\"Vice President\"},{\"group\":\"hawk-eye\",\"role_pl\":\"Lider projektu\",\"role_en\":\"Project Lead\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "igor-rostkowski",
     "name": "Igor Rostkowski",
-    "role": {
-      "pl": "Wiceprezes",
-      "en": "Vice President"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Wiceprezes",
+    "role_en": "Vice President",
+    "bio_pl": "",
+    "bio_en": "",
+    "socials": "[]",
+    "photo_url": "",
+    "sort_order": 3,
+    "assignments": "[{\"group\":\"zarzad\",\"role_pl\":\"Wiceprezes\",\"role_en\":\"Vice President\"},{\"group\":\"musc\",\"role_pl\":\"Lider projektu · Lider sekcji elektroniki\",\"role_en\":\"Project Lead · Electronics Lead\"}]",
+    "is_active": 1,
+    "show_photo": 0,
+    "profile_enabled": 0
   },
   {
     "id": "maciej-borowiecki",
     "name": "Maciej Borowiecki",
-    "role": {
-      "pl": "Członek zarządu",
-      "en": "Board Member"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Członek zarządu",
+    "role_en": "Board Member",
+    "bio_pl": "Studiuję informatykę na Wydziale MIM UW (3. rok). W kole działam od lutego 2025, obecnie jako lider projektu Blue Spark – autonomicznego pojazdu podwodnego – gdzie odpowiadam za część software'ową. Zaprojektowałem moduł wizji komputerowej, który wyznacza odległość i pozycję bramki i na którym opiera się nawigacja robota, oraz narzędzia do jego debugowania i walidacji przez SSH. W tym roku koordynowałem też prace nad symulacją pojazdu i postawiłem jej rdzeń w Gazebo. Na RoboSub 2026 w Los Angeles zdobyliśmy Special Award for Research.\nJestem współautorem artykułu o trajektoriach rojów dronów, który prezentowałem na IEEE OCEANS 2026 w Sanyi. Na ECCV 2026 w Malmö przedstawiałem plakat koła.\nOd wakacji odbywam staż jako Software Engineer w Goldman Sachs (Global Banking & Markets Engineering). W trakcie stażu wygrałem globalny wewnętrzny hackathon AI w kategorii „time & money saving”.\nHackathony: Junction 2026 w Espoo i 3. miejsce w kategorii software na BEST Hacking League 2025.",
+    "bio_en": "I'm a third-year Computer Science student at the University of Warsaw (MIM). I joined the club in February 2025 and now lead the Blue Spark project – an autonomous underwater vehicle – overseeing its software. I designed the computer vision module that estimates the gate's distance and position, which the robot's navigation relies on, plus tools for debugging and validating it over SSH. This year I coordinated work on the vehicle simulation and set up its core in Gazebo. At RoboSub 2026 in Los Angeles we won the Special Award for Research.\nI co-authored a paper on drone swarm trajectories, which I presented at IEEE OCEANS 2026 in Sanya. At ECCV 2026 in Malmö, I presented the club's poster.\nSince the summer, I've been a Software Engineering intern at Goldman Sachs (Global Banking & Markets Engineering), where I won the global internal AI hackathon in the \"time & money saving\" category.\nHackathons: Junction 2026 in Espoo and 3rd place (software category) at BEST Hacking League 2025.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/maciej-borowiecki1/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/MaciejBorowiecki\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136037/kn-spa-i-blsps/members/maciej-borowiecki-profile-20261201.jpg",
+    "sort_order": 4,
+    "assignments": "[{\"group\":\"zarzad\",\"role_pl\":\"Członek zarządu\",\"role_en\":\"Board Member\"},{\"group\":\"bluespark\",\"role_pl\":\"Lider projektu · Software\",\"role_en\":\"Project Lead · Software\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "antoni-lyzwa",
     "name": "Antoni Łyżwa",
-    "role": {
-      "pl": "Konstruktor",
-      "en": "Mechanical Designer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Konstruktor",
+    "role_en": "Mechanical Designer",
+    "bio_pl": "Jestem studentem 3. roku mechatroniki (spec. automatyka i robotyka) na Wojskowej Akademii Technicznej. W KN SPA działam w sekcji mechanicznej projektu BlueSpark, gdzie odpowiadam za rozwój i modernizację istniejącej konstrukcji — od projektowania CAD po montaż i integrację podzespołów.\n\nOd 4 lat pracuję jako elektryk pojazdowy przy diagnostyce i renowacji instalacji w klasycznych Porsche, Audi i BMW, a obecnie w autach amerykańskich i motocyklach. Realizuję własne projekty mechatroniczne od koncepcji po uruchomienie: wdrożyłem w fabryce autorski sterownik chłodzenia form wtryskowych (schemat, PCB, obudowa, firmware), konstruuję drukarkę 3D CoreXY i odbudowałem od podstaw Yamahę WR450F. Startowałem też w zawodach ślizgów RC oraz wyścigach dronów FPV.\n\nPracuję w Fusion 360 i MATLAB/Simulink, łącząc projektowanie z praktyką w obróbce skrawaniem i prototypowaniu elektroniki. W KN SPA rozwijam współpracę zespołową w projektach R&D.",
+    "bio_en": "I am a 3rd-year Mechatronics student (Automation and Robotics) at the Military University of Technology (WAT). At KN SPA, I work in the BlueSpark mechanical team, developing and upgrading the existing structure—from CAD design to assembly and component integration.\n\nWith 4 years of experience as an automotive electrician, I handle diagnostics and wiring restoration for classic Porsche, Audi, and BMW cars, and currently American vehicles and motorcycles. My end-to-end mechatronic projects include an industrial injection mold cooling controller (schematics, PCB, enclosure, firmware, factory commissioning), a custom CoreXY 3D printer, and a full Yamaha WR450F rebuild. I have also competed in RC powerboat and FPV drone racing.\n\nProficient in Fusion 360 and MATLAB/Simulink, I pair engineering design with hands-on machining and electronics prototyping. At KN SPA, I develop teamwork skills on multidisciplinary R&D projects.",
+    "socials": "[]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136043/kn-spa-i-blsps/members/antoni-lyzwa-profile-20261201.jpg",
+    "sort_order": 5,
+    "assignments": "[{\"group\":\"bluespark\",\"role_pl\":\"Konstruktor\",\"role_en\":\"Mechanical Designer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "julian-maleta",
     "name": "Julian Maleta",
-    "role": {
-      "pl": "Konstruktor",
-      "en": "Mechanical Designer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Konstruktor",
+    "role_en": "Mechanical Designer",
+    "bio_pl": "Mam na imię Julian i studiuję lotnictwo i kosmonautykę na Politechnice Warszawskiej. Od 2025 roku jestem członkiem sekcji mechaniczno-projektowej zespołu BlueSpark, gdzie zajmuję się projektowaniem elementów konstrukcyjnych drona w środowisku CAD. Odpowiadam za zapewnienie szczelności konstrukcji, dobór rozwiązań uszczelniających oraz weryfikację newralgicznych połączeń. Zajmuję się również doborem i rozmieszczeniem obciążenia oraz wyważeniem robota. Przeprowadzam symulacje przepływowe (CFD) oraz analizy wytrzymałościowe projektowanych konstrukcji z wykorzystaniem metody elementów skończonych (MES). W 2026 roku nasz dron z powodzeniem wziął udział w międzynarodowych zawodach RoboSub w Los Angeles.",
+    "bio_en": "My name is Julian, and I study Aerospace Engineering at Warsaw University of Technology. Since 2025, I have been a member of the BlueSpark team's mechanical design section, where I design structural components for our underwater drone using CAD software. I am responsible for ensuring the watertightness of the structure, selecting appropriate sealing solutions, and verifying critical connections. My responsibilities also include ballast selection and distribution, as well as balancing the robot. I perform computational fluid dynamics (CFD) simulations and structural strength analyses using the finite element method (FEM). In 2026, our drone successfully competed in the international RoboSub competition in Los Angeles.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/julian-maleta\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136041/kn-spa-i-blsps/members/julian-maleta-profile-20261201.jpg",
+    "sort_order": 6,
+    "assignments": "[{\"group\":\"bluespark\",\"role_pl\":\"Konstruktor\",\"role_en\":\"Mechanical Designer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "szymon-jezierski",
     "name": "Szymon Jezierski",
-    "role": {
-      "pl": "Konstruktor",
-      "en": "Mechanical Designer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Konstruktor",
+    "role_en": "Mechanical Designer",
+    "bio_pl": "Cześć! Jestem Szymon i studiuję Lotnictwo i Kosmonautykę (3. rok) na Politechnice Warszawskiej oraz Astronomię (1. rok) na Uniwersytecie Warszawskim. W Naszym kole zajmuję się sekcją mechaniki i projektowania konstrukcji. W kole jestem od 2025 roku, udzielam się w samorządzie studentów, a w wolnym czasie lubię żeglować, chodzić po górach i modyfikować swój samochód. Mój ulubiony kolor to niebieski, dlatego jestem w projekcie BlueSpark! :)",
+    "bio_en": "Hi! I'm Szymon, a third-year Aerospace Engineering student at Warsaw University of Technology and a first-year Astronomy student at the University of Warsaw. In our club, I'm part of the mechanics and structural design team. I've been a member since 2025, and I'm also active in student government. In my free time, I enjoy sailing, hiking, and modifying my car. My favorite color is blue, which is why I'm in the BlueSpark project! :)",
+    "socials": "[]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571363/kn-spa-i-blsps/members/szymon-jezierski-profile-20261206.jpg",
+    "sort_order": 7,
+    "assignments": "[{\"group\":\"bluespark\",\"role_pl\":\"Konstruktor\",\"role_en\":\"Mechanical Designer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "marcin-wieczorek",
     "name": "Marcin Wieczorek",
-    "role": {
-      "pl": "Konstruktor · Administrator Strony",
-      "en": "Mechanical Designer · Website Administrator"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Konstruktor · Administrator Strony",
+    "role_en": "Mechanical Designer · Website Administrator",
+    "bio_pl": "Cześć, jestem Marcin i studiuję mechatronikę na Wojskowej Akademii Technicznej. Jestem na IV roku, a w tym semestrze czeka mnie obrona pracy inżynierskiej. W kole pełnię funkcję konstruktora w projekcie BlueSpark, a także dbam o działanie naszej pięknej strony internetowej :) \n\nDo koła dołączyłem ze względu na zainteresowanie systemami bezzałogowymi. Moja pasja narodziła się podczas praktyk w PIAP, gdzie pracowałem m.in. przy tworzeniu modułów do PIAP Hunter. \n\nW tym roku brałem również udział w programie Polskiego Funduszu Rozwoju, \"Szkoła Pionierów\". W zespole technicznym zajmowałem się początkowo opracowaniem bezzałogowego systemu do prac podziemnych na Księżycu. Później zmieniliśmy kierunek projektu i skupiliśmy się na tworzeniu drukarki wielkoformatowej do zastosowań księżycowych.",
+    "bio_en": "Hi, I’m Marcin, and I study mechatronics at the Military University of Technology. I’m in my fourth year, and I’ll be defending my engineering thesis this semester. \n\nIn our student club, I work as a mechanical design engineer on the BlueSpark project, and I also keep our beautiful website running :) I joined the club because of my interest in unmanned systems. This passion began during my internship at PIAP, where my work included helping develop modules for the PIAP Hunter. \n\nThis year, I also took part in a programme run by the Polish Development Fund, \"School of Pioneers\". As part of the technical team, I initially worked on developing an unmanned system for underground operations on the Moon. We later pivoted the project’s focus to developing a large-format printer for lunar applications.",
+    "socials": "[{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/wieczorek-marcin/\"},{\"label\":\"GitHub\",\"url\":\"https://github.com/Dajablo\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796135442/kn-spa-i-blsps/members/marcin-wieczorek-profile-20261201.jpg",
+    "sort_order": 8,
+    "assignments": "[{\"group\":\"bluespark\",\"role_pl\":\"Konstruktor · Administrator Strony\",\"role_en\":\"Mechanical Designer · Website Administrator\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "bartosz-ogorkiewicz",
     "name": "Bartosz Ogórkiewicz",
-    "role": {
-      "pl": "Software Engineer",
-      "en": "Software Engineer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Software Engineer",
+    "role_en": "Software Engineer",
+    "bio_pl": "Studiuję informatykę na MIMUW (II rok). Najbardziej kręci mnie styk robotyki i AI, czyli maszyny, które same uczą się działać w prawdziwym świecie. Trochę też to, jak robi to mózg. Do tego algorytmika i AI safety, bo coraz mądrzejsze modele muszą też być bezpieczne.\n\nW BlueSparku napisałem logikę misji i utrzymywanie głębokości naszego pojazdu podwodnego, a teraz buduję symulację w Gazebo, planuję zadania na SAUVC i projektuję ramię robotyczne. Zrobiłem też stronę zespołu (8. miejsce na 58 na RoboSub 2026). Poza BlueSparkiem współtworzyłem paper o roju dronów, który komunikuje się z opóźnieniem (obecnie w recenzji na warsztacie przy AAAI-27). W Creotechu rozwijam system zarządzania ruchem dronów finansowany przez Europejską Agencję Kosmiczną (ESA).\n\nPo zajęciach uprawiam sporty i sporo podróżuję. Latam dronem, czytam sci-fi i lubię gry w stylu szachów.",
+    "bio_en": "I study Computer Science at the University of Warsaw (2nd year). I'm mostly into where robotics meets AI: machines that learn to act in the real world, and a bit of how the brain pulls that off. I'm also into algorithms and AI safety, because models that keep getting smarter also need to stay safe.\n\nAt BlueSpark I wrote the mission logic and depth-hold control for our underwater vehicle. Now I'm building our Gazebo simulation, planning tasks for SAUVC and designing a robotic arm. I also built the team website (8th of 58 at RoboSub 2026). Outside BlueSpark, I co-authored a paper on drone swarms that communicate with delays (currently under review at an AAAI-27 workshop). At Creotech, I work on a drone traffic management system funded by the European Space Agency.\n\nIn my free time I do sports and travel a lot. I fly drones, read sci-fi and enjoy chess-like strategy games.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/bartoszogorkiewicz/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/bartek-ogorkiewicz\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571366/kn-spa-i-blsps/members/bartosz-ogorkiewicz-profile-20261206.jpg",
+    "sort_order": 9,
+    "assignments": "[{\"group\":\"bluespark\",\"role_pl\":\"Software Engineer\",\"role_en\":\"Software Engineer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "hubert-zientara",
     "name": "Hubert Zientara",
-    "role": {
-      "pl": "Software Engineer",
-      "en": "Software Engineer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Software Engineer",
+    "role_en": "Software Engineer",
+    "bio_pl": "Cześć, jestem Hubert i jestem aktualnie na III roku Informatyki na Uniwersytecie Warszawskim. Poprzedni rok pracowałem nad projektem FlySearch - wraz z Jankiem Matusiakiem i Jankiem Mikołajczykiem napisaliśmy oprogramowanie, które pozwala przetestować jak popularne LLMy radzą sobie z nawigowaniem drona w misjach poszukiwawczych. Projekt jest w fazie testów terenowych, a za pracę nad nim udało nam się otrzymać stypendium Narodowego Centrum Nauki. Aktualnie zaczynam pracę w zespole software w projekcie BlueSpark, czyli projekcie drona podwodnego. \nW wakacje miałem okazję odbyć staż w Visie, poszerzając moją wiedzę na temat uczenia maszynowego. Interesuję się cyberbezpieczeństwem i kryptografią oraz programowaniem niskopoziomowym. Prywatnie w wolnym czasie składam origami.",
+    "bio_en": "Hi, I’m Hubert, and I’m currently in my third year of Computer Science at the University of Warsaw. Last year, I worked on a project called FlySearch with Janek Matusiak and Janek Mikołajczyk. We developed software that lets researchers test how well popular LLMs can navigate a drone during search-and-rescue missions. The project is currently undergoing field testing, and our work earned us a grant from the National Science Centre.\n\nI’m now starting work on the software team for BlueSpark, an underwater drone project.\n\nOver the summer, I had the opportunity to intern at Visa, where I expanded my knowledge of machine learning. I’m interested in cybersecurity, cryptography, and low-level programming. In my free time, I enjoy making origami.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/hubert-zientara/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/Qwerty8668\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571367/kn-spa-i-blsps/members/hubert-zientara-profile-20261206.jpg",
+    "sort_order": 10,
+    "assignments": "[{\"group\":\"bluespark\",\"role_pl\":\"Software Engineer\",\"role_en\":\"Software Engineer\"},{\"group\":\"snows-eye\",\"role_pl\":\"Inżynier · Programista\",\"role_en\":\"Engineer · Developer\"},{\"group\":\"flysearch\",\"role_pl\":\"Lider zespołu software\",\"role_en\":\"Software Team Lead\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "jan-ciecierski",
     "name": "Jan Ciecierski",
-    "role": {
-      "pl": "Software Engineer",
-      "en": "Software Engineer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Software Engineer",
+    "role_en": "Software Engineer",
+    "bio_pl": "Studiuję informatykę na Wydziale MIM UW (3. rok). W kole, w projekcie Blue Spark, autonomicznym pojeździe podwodnym, zajmuję się autonomią i integracją. Napisałem większość warstwy decyzyjnej w Pythonie i ROS 2 oraz system wdrażania na cztery Raspberry Pi w Dockerze. Na RoboSub 2026 w Los Angeles zdobyliśmy Special Award for Research jako jedyna drużyna z Europy.\nJestem współautorem artykułu o trajektoriach rojów dronów na IEEE OCEANS 2026 w Sanyi, gdzie prowadziłem też sesję.\nOdbywam staż w Creotech Geo przy DTM Tools, systemie zarządzania ruchem dronów dla Europejskiej Agencji Kosmicznej. Zajmuję się komunikacją urządzeń wbudowanych z backendem i dekodowaniem protokołów lotniczych, m.in. ADS-B.\nHackathony: Junction 2026 w Espoo (wyzwanie Break the AI, mój pomysł na zadania CAD obnażające słabości modeli AI) i 3. miejsce w kategorii software na BEST Hacking League.\nTechnologie: Python, C/C++, ROS 2, Linux, Docker. Interesują mnie systemy autonomiczne i robotyka.",
+    "bio_en": "I study Computer Science at the University of Warsaw (MIMUW, 3rd year). In the group's Blue Spark project, an autonomous underwater vehicle, I handle autonomy and integration. I wrote most of the decision-making layer in Python and ROS 2 and the Docker deployment to four Raspberry Pis. At RoboSub 2026 in Los Angeles we won the Special Award for Research as the only European entrant.\n\nI co-authored a paper on drone swarm trajectories at IEEE OCEANS 2026 in Sanya, where I also chaired a session.\n\nI am an intern at Creotech Geo, working on DTM Tools, a drone traffic management platform for the European Space Agency. There I build communication between embedded devices and the backend and decode aviation protocols such as ADS-B.\n\nHackathons: Junction 2026 in Espoo (Break the AI challenge, my concept of CAD tasks exposing where AI models fail) and 3rd place in the software category at BEST Hacking League.\n\nTech: Python, C/C++, ROS 2, Linux. Interests: autonomous systems and robotics.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/jan-ciecierski\"}, {\"label\": \"GitHub\", \"url\": \"https://www.github.com/jacier8\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571362/kn-spa-i-blsps/members/jan-ciecierski-profile-20261206.jpg",
+    "sort_order": 11,
+    "assignments": "[{\"group\":\"bluespark\",\"role_pl\":\"Software Engineer\",\"role_en\":\"Software Engineer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "maciej-karwik",
     "name": "Maciej Karwik",
-    "role": {
-      "pl": "Software Engineer",
-      "en": "Software Engineer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Software Engineer",
+    "role_en": "Software Engineer",
+    "bio_pl": "",
+    "bio_en": "",
+    "socials": "[]",
+    "photo_url": "",
+    "sort_order": 12,
+    "assignments": "[{\"group\":\"bluespark\",\"role_pl\":\"Software Engineer\",\"role_en\":\"Software Engineer\"}]",
+    "is_active": 1,
+    "show_photo": 0,
+    "profile_enabled": 0
   },
   {
     "id": "milosz-koczorowski",
     "name": "Miłosz Koczorowski",
-    "role": {
-      "pl": "Software Engineer",
-      "en": "Software Engineer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Software Engineer",
+    "role_en": "Software Engineer",
+    "bio_pl": "Jestem studentem drugiego roku informatyki na Uniwersytecie Warszawskim. W kole zajmuję się oprogramowaniem dla projektu Bluespark. W wolnym czasie lubię chodzić na siłownię.",
+    "bio_en": "I am a second-year computer science student at the University of Warsaw. In the club, I work on the software for the Bluespark project. In my free time, I like going to the gym.",
+    "socials": "[]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571363/kn-spa-i-blsps/members/milosz-koczorowski-profile-20261206.jpg",
+    "sort_order": 13,
+    "assignments": "[{\"group\":\"bluespark\",\"role_pl\":\"Software Engineer\",\"role_en\":\"Software Engineer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "maciej-malewicz",
     "name": "Maciej Malewicz",
-    "role": {
-      "pl": "Lider projektu · Research",
-      "en": "Project Lead · Research"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Lider projektu · Research",
+    "role_en": "Project Lead · Research",
+    "bio_pl": "Nazywam się Maciek i na trzecim roku informatyki na Uniwersytecie Warszawskim. Dołączyłem do KN SPA jako członek zespołu naukowego zajmującego się zastosowaniem Gaussian Splattingu to trenowania modeli uczenia maszynowego. Teraz jestem liderem zespołu prowadzącego dalsze badania związane z tymi zagadnieniami. W wolnym czasie zajmuję się informatyką, oraz uczę się grać na gitarze. W sumie to ostatnio nie mam wolnego czasu.",
+    "bio_en": "My name is Maciek, and I'm a third-year Computer Science student at the University of Warsaw. I joined KN SPA as a member of a research team exploring the use of Gaussian Splatting for training machine learning models. I'm now leading a team conducting further research in this area.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/maciej-malewicz/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/malevitzch\"}, {\"label\": \"OpenReview\", \"url\": \"https://openreview.net/profile?id=~Maciej_Malewicz1\"}]",
+    "photo_url": "",
+    "sort_order": 14,
+    "assignments": "[{\"group\":\"bluespark-research\",\"role_pl\":\"Lider projektu · Research\",\"role_en\":\"Project Lead · Research\"}]",
+    "is_active": 1,
+    "show_photo": 0,
+    "profile_enabled": 1
   },
   {
     "id": "aleksandra-lipinska",
     "name": "Aleksandra Lipińska",
-    "role": {
-      "pl": "Software Engineer & Research",
-      "en": "Software Engineer & Research"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Software Engineer & Research",
+    "role_en": "Software Engineer & Research",
+    "bio_pl": "Jestem Ola i studiuję Fizykę Indywidualną oraz Energetykę Jądrową na Uniwersytecie Warszawskim. W KN SPA pracuję nad wykorzystaniem 3D Gaussian Splatting w środowisku podwodnym do detekcji anomalii. Działam również w zarządzie Koła Naukowego Fizyki Jądrowej i Cząstek Elementarnych, a w wolnym czasie tworzę prace plastyczne japońską techniką kiri-e.",
+    "bio_en": "My name is Ola, and I’m studying Physics and Nuclear Energy at the University of Warsaw. At KN SPA, I’m working on the application of 3D Gaussian Splatting in an underwater environment for anomaly detection. I’m also a board member of the Nuclear and Particle Physics Students Club, and in my free time, I create artworks using the Japanese kiri-e technique.",
+    "socials": "[{\"label\":\"LinkedIn\",\"url\":\"https://www.linkedin.com/in/aleksandra-lipińska\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136041/kn-spa-i-blsps/members/aleksandra-lipinska-profile-20261201.jpg",
+    "sort_order": 15,
+    "assignments": "[{\"group\":\"bluespark-research\",\"role_pl\":\"Software Engineer & Research\",\"role_en\":\"Software Engineer & Research\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "jan-matusiak",
     "name": "Jan Matusiak",
-    "role": {
-      "pl": "Software Engineer & Research",
-      "en": "Software Engineer & Research"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Software Engineer & Research",
+    "role_en": "Software Engineer & Research",
+    "bio_pl": "Studiuję Inżynierię Danych na trzecim roku na Politechnice Gdańskiej, gdzie jestem stypendystą rektora. W KN SPA współtworzyłem oprogramowanie dla projektu FlySearch, umożliwiające testowanie modeli wizyjno-językowych w nawigacji dronem – napisałem większość kodu pokładowego drona oraz współtworzyłem protokół komunikacji ze stacją naziemną. W ramach projektu otrzymałem stypendium NCN i byłem współautorem plakatu prezentowanego na konferencji ML in PL 2026. Obecnie w projekcie Blue Spark odpowiadam za trening i ewaluację modeli detekcji anomalii na danych podwodnych, wzbogaconych syntetycznie metodą Gaussian Splatting. Wyniki opisaliśmy w artykule przyjętym na warsztaty Marine Vision przy konferencji ECCV 2026. Pracuję jako stażysta Data Science w dataplace.ai, gdzie analizuję dane geoprzestrzenne, a wcześniej odbyłem staż jako programista Java w Sii Polska. Najwięcej satysfakcji daje mi wyjaśnianie i przewidywanie na podstawie danych zjawisk, które obserwujemy na co dzień.",
+    "bio_en": "I am a third-year Data Engineering student at Gdańsk University of Technology, where I hold the Rector's Scholarship. At KN SPA, I co-developed software for the FlySearch project that enables testing vision-language models for drone navigation – I wrote most of the drone's onboard code and co-designed the communication protocol with the ground station. Within the project, I received an NCN scholarship and co-authored a poster presented at ML in PL 2026. In the Blue Spark project, I am currently responsible for training and evaluating anomaly detection models on underwater data synthetically augmented using Gaussian Splatting. We described the results in a paper accepted at the Marine Vision workshop at ECCV 2026. I work as a Data Science Intern at dataplace.ai, where I analyze geospatial data, and previously completed an internship as a Java Developer at Sii Poland. What I find most rewarding is using data to explain and predict the phenomena we observe every day.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/janmatusiak/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/JanMatusiak\"}, {\"label\": \"OpenReview\", \"url\": \"https://openreview.net/profile?id=%7EJan_Matusiak1\"}]",
+    "photo_url": "",
+    "sort_order": 16,
+    "assignments": "[{\"group\":\"bluespark-research\",\"role_pl\":\"Software Engineer & Research\",\"role_en\":\"Software Engineer & Research\"},{\"group\":\"flysearch\",\"role_pl\":\"Software Engineer\",\"role_en\":\"Software Engineer\"}]",
+    "is_active": 1,
+    "show_photo": 0,
+    "profile_enabled": 1
   },
   {
     "id": "maria-turbak",
     "name": "Maria Turbak",
-    "role": {
-      "pl": "Software Engineer & Research",
-      "en": "Software Engineer & Research"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Software Engineer & Research",
+    "role_en": "Software Engineer & Research",
+    "bio_pl": "Cześć! Mam na imię Maria i jestem studentką III roku informatyki na Uniwersytecie Łódzkim. Niedawno dołączyłam do KN SPA, żeby rozwijać się również poza studiami. Jestem w zespole badawczym pracującym nad zastosowaniem Gaussian Splattingu to trenowania modeli uczenia maszynowego. Łączę pracę analityczną z praktycznym programowaniem w zespole software w projekcie BlueSpark. Interesuję mnie Machine Learning oraz cyberbezpieczeństwo. W wolnych chwilach uwielbiam podróżować, czytać książki i szydełkować.",
+    "bio_en": "Hi! My name is Maria, and I’m a third-year computer science student at the University of Łódź. I recently joined the SPA Scientific Club to further my development outside of my studies. I’m part of a research team working on the application of Gaussian Splatting to train machine learning models. I combine analytical work with hands-on programming as part of the software team on the BlueSpark project. I’m interested in machine learning and cybersecurity. In my free time, I love to travel, read books, and crochet.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/maria-anna-turbak\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/aurorealis12\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136042/kn-spa-i-blsps/members/maria-turbak-profile-20261201.jpg",
+    "sort_order": 17,
+    "assignments": "[{\"group\":\"bluespark-research\",\"role_pl\":\"Software Engineer & Research\",\"role_en\":\"Software Engineer & Research\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "radoslaw-palys",
     "name": "Radosław Pałys",
-    "role": {
-      "pl": "Lider sekcji algorytmów sterowania · Research",
-      "en": "Control Algorithms Lead · Research"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Lider sekcji algorytmów sterowania · Research",
+    "role_en": "Control Algorithms Lead · Research",
+    "bio_pl": "Jestem studentem 3 roku Informatyki stosowanej na Politechnice Wrocławskiej, a od 2 lat należę do projektu MUSC, gdzie wraz z moim zespołem zajmujemy się \nalgorytami sterowania, zarówno od strony teoretycznej jak i implementacyjnej. Na ten moment udało nam się napsisać pracę naukową  i przygotowujemy się do\ntestów praktycznych. Oprócz przedmiotów ścisłych szczególnie interesuje mnie kino.",
+    "bio_en": "I'm a third-year Applied Computer Science student at Wrocław University of Science and Technology. For the past two years, I've been a member of the MUSC project, where my team and I work on control algorithms, both from a theoretical and an implementation perspective. \nWe have written a research paper and are now preparing for practical tests. Besides the sciences, I'm especially interested in cinema.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/radekpalys/\"}]",
+    "photo_url": "",
+    "sort_order": 18,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Lider sekcji algorytmów sterowania · Research\",\"role_en\":\"Control Algorithms Lead · Research\"}]",
+    "is_active": 1,
+    "show_photo": 0,
+    "profile_enabled": 1
   },
   {
     "id": "szymon-skierski",
     "name": "Szymon Skierski",
-    "role": {
-      "pl": "Lider sekcji wizji komputerowej · Software Engineer",
-      "en": "Computer Vision Lead · Software Engineer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Lider sekcji wizji komputerowej · Software Engineer",
+    "role_en": "Computer Vision Lead · Software Engineer",
+    "bio_pl": "Jestem Szymon, studiuję Informatykę na 3 roku na MIMUW, a w kole zajmowałem się różnymi rzeczami już około półtora roku. Jestem odpowiedzialny za aspekt wizyjny w projekcie MUSC. Poleciałem z innymi członkami koła na konferencję ECCV 2026 reprezentując KN SPA. W wolnym czasie wspinam się po ścianach wspinaczkowych i uczę się grać na pianinie.",
+    "bio_en": "I'm Szymon, a third-year Computer Science student at MIMUW, and I've been involved in a variety of things in the research club for about a year and a half. I'm responsible for the computer vision side of the MUSC project. Together with other group members, I flew to the ECCV 2026 conference to represent KN SPA. In my free time, I go climbing at climbing gyms and I'm learning to play the piano.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/szymon-skierski-824043399/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/sudogie3\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571367/kn-spa-i-blsps/members/szymon-skierski-profile-20261206.jpg",
+    "sort_order": 19,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Lider sekcji wizji komputerowej · Software Engineer\",\"role_en\":\"Computer Vision Lead · Software Engineer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "jan-gogulski",
     "name": "Jan Gogulski",
-    "role": {
-      "pl": "Elektronika",
-      "en": "Electronics"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Elektronika",
+    "role_en": "Electronics",
+    "bio_pl": "Jestem studentem pierwszego roku elektroniki na Politechnice Warszawskiej. W kole zajmuję się elektroniką, a także aspektami konstrukcyjnymi.Działam w projekcie MUSC. Interesuję się projektami DIY, elektroniką, fizyką,drukiem 3D oraz sportem. Szczególnie uwielbiam windsurfing, rajdy na orientację oraz szachy. Doświadczenie zdobywałem realizując hobbystyczne projekty.",
+    "bio_en": "I am a first-year Electronics student at the Warsaw University of Technology. Within our student club, I focus on electronics as well as mechanical design aspects, and I am currently involved in the MUSC project. My interests include DIY projects, electronics, physics, 3D printing, and sports. In particular, I love windsurfing, orienteering, and chess. I gained my hands-on experience by working on various hobby projects.",
+    "socials": "[]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571362/kn-spa-i-blsps/members/jan-gogulski-profile-20261206.jpg",
+    "sort_order": 20,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Elektronika\",\"role_en\":\"Electronics\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "bartosz-kosciolek",
     "name": "Bartosz Kościołek",
-    "role": {
-      "pl": "Elektronika",
-      "en": "Electronics"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Elektronika",
+    "role_en": "Electronics",
+    "bio_pl": "Studiuję informatykę na drugim roku na Wydziale Matematyki, Informatyki i Mechaniki Uniwersytetu Warszawskiego. W KN SPA działam w projekcie MUSC, gdzie odpowiadam za projektowanie dedykowanych płytek drukowanych (PCB) oraz schematów elektronicznych w środowisku KiCad dla systemów lotniczych i bezzałogowych statków powietrznych (UAV). Poza kołem aktywnie współtworzę społeczność akademicką jako członek Rady Wydziału oraz działam w Business Teamie Samorządu Studentów MIMUW. Doświadczenie w świecie IT zdobywałem podczas praktyk w Głównym Urzędzie Nadzoru Budowlanego, automatyzując procesy, a także zasiadając w Komisji Regulaminowej Olimpiady Informatycznej. W wolnym czasie uwielbiam podróżować, a moją wielką pasją jest nurkowanie.",
+    "bio_en": "I am a second-year Computer Science student at the Faculty of Mathematics, Informatics and Mechanics, University of Warsaw. At KN SPA, I am involved in the MUSC project, where I am responsible for designing custom Printed Circuit Boards (PCBs) and electronic schematics in KiCad for airborne and unmanned aerial vehicle (UAV) systems. Outside the student society, I actively contribute to the academic community as a Faculty Council Member and as part of the Business Team in the MIMUW Students' Council. I gained experience in the IT world during an internship at the General Office of Building Control, focusing on process automation, as well as by serving on the Rules Committee for the Olympiad in Informatics. In my free time, I love traveling, and diving is my great passion.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/bartoszkosciolek/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/Noyzik512\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136040/kn-spa-i-blsps/members/bartosz-kosciolek-profile-20261201.jpg",
+    "sort_order": 21,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Elektronika\",\"role_en\":\"Electronics\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "andrzej-pijanowski",
     "name": "Andrzej Pijanowski",
-    "role": {
-      "pl": "Wizja komputerowa · Software Engineer",
-      "en": "Computer Vision · Software Engineer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Wizja komputerowa · Software Engineer",
+    "role_en": "Computer Vision · Software Engineer",
+    "bio_pl": "Hej! Jestem Andrzej, studiuję na 3 roku informatyki na MIMUW, w kole należę do teamu MUSC i dotychczas zajmowałem się systemem wizji roju dronów. Mam również doświadczenie w projektach komercyjnych dotyczących danych satelitarnych jako podwykonwaca ESA. Aktualnie zmagam się z szybką oraz niezawodnym znajdywaniem i identyfikacją dronów w każdych możliwych warunkach.",
+    "bio_en": "Hi! I'm Andrzej, a third-year Computer Science student at MIMUW (University of Warsaw). In our student research club, I'm part of the MUSC team, where I've been working on a drone swarm vision system. I also have experience in commercial satellite data projects as an ESA subcontractor. Currently, I'm tackling fast and reliable drone detection and identification in all possible conditions.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/andrzejpijanowski/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/bountx\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571366/kn-spa-i-blsps/members/andrzej-pijanowski-profile-20261206.jpg",
+    "sort_order": 22,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Wizja komputerowa · Software Engineer\",\"role_en\":\"Computer Vision · Software Engineer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "szymon-kowalski",
     "name": "Szymon Kowalski",
-    "role": {
-      "pl": "Wizja komputerowa · Software Engineer",
-      "en": "Computer Vision · Software Engineer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Wizja komputerowa · Software Engineer",
+    "role_en": "Computer Vision · Software Engineer",
+    "bio_pl": "Jestem na III roku informatyki na Uniwersytecie Warszawskim. Zeszłego lata zdobyłem pierwsze doświadczenie w branży na stażu w Visie. W KNSPA zajmuję się wizją komputerową w projekcie MUSC. Zawsze lubiłem matematykę, algorytmikę i klasyczną inżynierię oprogramowania, ale ostatnio interesuję się głównie sztuczną inteligencją.",
+    "bio_en": "I’m a third-year Computer Science student at the University of Warsaw. Last summer, I gained my first industry experience as an intern at Visa. At the KNSPA, I work on computer vision for the MUSC project. I’ve always enjoyed mathematics, algorithms, and traditional software engineering, though recently my main focus has been artificial intelligence.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/szymon-kowalski-066053260\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/Szympankson\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136040/kn-spa-i-blsps/members/szymon-kowalski-profile-20261201.jpg",
+    "sort_order": 23,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Wizja komputerowa · Software Engineer\",\"role_en\":\"Computer Vision · Software Engineer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "marcin-misiewicz",
     "name": "Marcin Misiewicz",
-    "role": {
-      "pl": "Architektura systemów · Software Engineer",
-      "en": "Systems Architecture · Software Engineer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Architektura systemów · Software Engineer",
+    "role_en": "Systems Architecture · Software Engineer",
+    "bio_pl": "jestem marcin jestem inzynierem od MUSCa napisalem prace naukowa i studiuje informatyke na wydziale EITI gdzie zdobywam cenne doswiadczenie potrzebne mi w pracy w ktorej pracuje. Pasujonuje sie AI lub jak Donald Trump zaczal mowic SI - super intelligence. Lubię do tego dobrze zjeść, siłownię i biegam na różne dystanse :) Na imie Marcin na nazwisko Misiewicz - to mowi wszystko ;^)",
+    "bio_en": "I’m Marcin, an engineer at MUSC. I’ve authored a scientific paper and am currently studying computer science at the Faculty of Electronics and Information Technology (EITI), where I’m gaining valuable experience that I apply in my professional work. I’m passionate about AI—or, as Donald Trump has started calling it, \"SI\" (super intelligence). I also enjoy good food, hitting the gym, and running various distances :) My first name is Marcin, my last name is Misiewicz—that says it all ;^)",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/marcin-misiewicz-20758a3b0\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571365/kn-spa-i-blsps/members/marcin-misiewicz-profile-20261206.jpg",
+    "sort_order": 24,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Architektura systemów · Software Engineer\",\"role_en\":\"Systems Architecture · Software Engineer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "wojciech-rybak",
     "name": "Wojciech Rybak",
-    "role": {
-      "pl": "Algorytmy sterowania · Research",
-      "en": "Control Algorithms · Research"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Algorytmy sterowania · Research",
+    "role_en": "Control Algorithms · Research",
+    "bio_pl": "",
+    "bio_en": "",
+    "socials": "[]",
+    "photo_url": "",
+    "sort_order": 25,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Algorytmy sterowania · Research\",\"role_en\":\"Control Algorithms · Research\"}]",
+    "is_active": 1,
+    "show_photo": 0,
+    "profile_enabled": 0
   },
   {
     "id": "mikolaj-sczogel",
     "name": "Mikołaj Sczogel",
-    "role": {
-      "pl": "Algorytmy sterowania · Research",
-      "en": "Control Algorithms · Research"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Algorytmy sterowania · Research",
+    "role_en": "Control Algorithms · Research",
+    "bio_pl": "",
+    "bio_en": "",
+    "socials": "[]",
+    "photo_url": "",
+    "sort_order": 26,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Algorytmy sterowania · Research\",\"role_en\":\"Control Algorithms · Research\"}]",
+    "is_active": 1,
+    "show_photo": 0,
+    "profile_enabled": 0
   },
   {
     "id": "krzysztof-korczak",
     "name": "Krzysztof Korczak",
-    "role": {
-      "pl": "Algorytmy sterowania · Research",
-      "en": "Control Algorithms · Research"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Algorytmy sterowania · Research",
+    "role_en": "Control Algorithms · Research",
+    "bio_pl": "",
+    "bio_en": "",
+    "socials": "[]",
+    "photo_url": "",
+    "sort_order": 27,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Algorytmy sterowania · Research\",\"role_en\":\"Control Algorithms · Research\"}]",
+    "is_active": 1,
+    "show_photo": 0,
+    "profile_enabled": 0
   },
   {
     "id": "sylwia-opat",
     "name": "Sylwia Opat",
-    "role": {
-      "pl": "Algorytmy sterowania · Research",
-      "en": "Control Algorithms · Research"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Algorytmy sterowania · Research",
+    "role_en": "Control Algorithms · Research",
+    "bio_pl": "Cześć, jestem Sylwia i obecnie jestem na II roku fizyki na Uniwersytecie Warszawskim. Od niedawna należę do KN SPA, gdzie pracuję przy projekcie MUSC. Moim głównym zadaniem jest implementowanie MFG do sterowania rojem dronów. Interesuję się ML, szeroko pojętym programowaniem oraz astrofizyką. W wolnym czasie rozwijam również swoje umiejętności z zakresu elektroniki oraz udzielam się w Kole Automatyki i Robotyki UW, gdzie trwają prace nad łazikiem marsjańskim.",
+    "bio_en": "Hi, I'm Sylwia, currently a second-year Physics student at the University of Warsaw. I recently joined KN SPA, where I work on the MUSC project. My main task is implementing MFG for drone swarm control. I am interesed in ML, programming in a broad sense, and astrophysics. In my free time, I also develop my skills in electrinics and am involved in the University of Warsaw Automation and Robotics Club (KRA UW), which is currently working on a Mars rover.",
+    "socials": "[{\"label\": \"GitHub\", \"url\": \"https://github.com/sylwia1708\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571366/kn-spa-i-blsps/members/sylwia-opat-profile-20261206.jpg",
+    "sort_order": 28,
+    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Algorytmy sterowania · Research\",\"role_en\":\"Control Algorithms · Research\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "stanislaw-swiecki",
     "name": "Stanisław Świecki",
-    "role": {
-      "pl": "Lider zespołu konstrukcyjnego",
-      "en": "Airframe Design Team Lead"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Lider zespołu konstrukcyjnego",
+    "role_en": "Airframe Design Team Lead",
+    "bio_pl": "Cześć, jestem studentem 2 roku Lotnictwa i Kosmonautyki na wydziale MEiL Politechniki Warszawskiej. W kole naukowym jestem liderem zespołu konstrukcyjnego w projekcie Hawkeye. Mam na koncie zaprojektowanie i zbudowanie pierwszego prototypu płatowca, a obecnie prowadzę zespół w pracach nad jego kolejną, udoskonaloną iteracją. Aktualnie skupiam energię na wykorzystaniu technologii kompozytowej i próżniowej w konstrukcji naszego drona.",
+    "bio_en": "Hi, I’m a second-year Aerospace Engineering student at the Faculty of Power and Aeronautical Engineering, Warsaw University of Technology. As the Structural Team Lead for the Hawkeye project within our student research group, I successfully designed and built our first airframe prototype. Currently, I am leading the team in developing an upgraded iteration, focusing primarily on implementing composite and vacuum-bagging technologies into our UAV's structure.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/stanis%C5%82aw-%C5%9Bwiecki-2414853b9/\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136043/kn-spa-i-blsps/members/stanislaw-swiecki-profile-20261201.jpg",
+    "sort_order": 29,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Lider zespołu konstrukcyjnego\",\"role_en\":\"Airframe Design Team Lead\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "ksawery-radomski",
     "name": "Ksawery Radomski",
-    "role": {
-      "pl": "Lider zespołu elektroniki",
-      "en": "Electronics Team Lead"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Lider zespołu elektroniki",
+    "role_en": "Electronics Team Lead",
+    "bio_pl": "Cześć! Mam na imię Ksawery, studiuję lotnictwo i kosmonautykę na trzecim roku na Politechnice Warszawskiej. W zespole HAWK EYE budujemy bezzałogowy samolot do misji w stratosferze (HAPS). Odpowiadam za budowę i testy układu, za pomocą którego balon stratosferyczny wyniesie najpierw gondolę z elektroniką, a docelowo także nasz samolot.\n\nZaprojektowałem i zbudowałem gondolę oraz mechanizm zdalnego przepalania linki. Przy budowie gondoli wykorzystałem druk 3D, lutowałem elementy układu i koordynowałem prace nad elektroniką i oprogramowaniem.\n\nProjekt dał mi też okazję do poszukiwania radiosond IMGW. Zbudowałem własną antenę i nauczyłem się odbierać sygnały sond za pomocą radia programowalnego (SDR). Najwięcej satysfakcji dało mi jednak sprawdzenie mechanizmu odcinającego w praktyce. Podczas prób w tunelu aerodynamicznym, w mrozie i przy włączonym nawiewie, udało nam się zdalnie przepalić linkę oraz zebrać wszystkie dane z czujników. Teraz przed nami pierwszy lot gondoli w stratosferę.",
+    "bio_en": "Hi! I’m Ksawery, a third-year aerospace engineering student at Warsaw University of Technology. On the HAWK EYE team, we’re building an unmanned aircraft for stratospheric missions (HAPS). I’m responsible for building and testing the system that will let us lift our electronics gondola into the stratosphere by balloon and, eventually, launch our aircraft the same way.\n\nI designed and built the gondola and its remotely operated thermal cutdown mechanism. I used 3D printing to build the gondola, soldered electronic components and coordinated work on the electronics and software.\n\nThe project also led me to track down IMGW weather sondes. I built my own antenna and learned to receive their signals using software-defined radio (SDR). The most rewarding part was testing the cutdown mechanism in a wind tunnel. With the fan running in subzero temperatures, we remotely cut the line and collected data from every sensor. Next up is the gondola’s first flight into the stratosphere.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/ksawery-radomski-6bb917434\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/simba-lew\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136042/kn-spa-i-blsps/members/ksawery-radomski-profile-20261201.jpg",
+    "sort_order": 30,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Lider zespołu elektroniki\",\"role_en\":\"Electronics Team Lead\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "jakub-kucharski",
     "name": "Jakub Kucharski",
-    "role": {
-      "pl": "Konstruktor",
-      "en": "Mechanical Designer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Konstruktor",
+    "role_en": "Mechanical Designer",
+    "bio_pl": "Na co dzień programuję głównie w C++ i Javie oraz korzystam z Gita. Swoje zaplecze algorytmiczne budowałem już w liceum, startując w Olimpiadzie Informatycznej. Poza kodowaniem mam też podstawowe doświadczenie z elektroniką – hobbystycznie budowałem własne układy na Arduino. W kole chciałbym dalej rozwijać się w obszarze systemów autonomicznych, robotyki oraz systemów wbudowanych (a w przyszłości także wizji komputerowej).",
+    "bio_en": "On a daily basis, I mainly program in C++ and Java and use Git. I started building my algorithmic background back in high school by competing in the Polish Olympiad in Informatics. Outside of coding, I also have hands-on experience with basic electronics, having built hobbyist projects on Arduino. Through my work in the club, I aim to further develop my skills in autonomous systems, robotics, and embedded systems (with a future interest in computer vision).",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/jakub-kucharski-720b07371/\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571364/kn-spa-i-blsps/members/jakub-kucharski-profile-20261206.jpg",
+    "sort_order": 31,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Konstruktor\",\"role_en\":\"Mechanical Designer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "mateusz-filipiak",
     "name": "Mateusz Filipiak",
-    "role": {
-      "pl": "Konstruktor",
-      "en": "Mechanical Designer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Konstruktor",
+    "role_en": "Mechanical Designer",
+    "bio_pl": "Hej, nazywam się Mateusz i jestem studentem III roku energetyki na Wydziale Mechanicznym Energetyki i Lotnictwa na PW. W koło zaangażowałem się w październiku 2026 roku. Należę do sekcji konstrukcji, gdzie zajmuję się projektowaniem oraz składaniem drona. W wolnym czasie lubię chodzić na siłownię, a także doceniam chwile na rowerze, które mam tylko dla siebie.",
+    "bio_en": "Hi, my name is Mateusz and I’m a third-year Power Engineering student at the Faculty of Power and Aeronautical Engineering at Warsaw University of Technology (WUT). I joined the student club in October 2026. I'm part of the structural design section, where I focus on designing and assembling our drone. In my free time, I enjoy going to the gym, and I also really value cycling moments that I have all to myself.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/mateusz-filipiak-4a27b1354/\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571361/kn-spa-i-blsps/members/mateusz-filipiak-profile-20261206.jpg",
+    "sort_order": 32,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Konstruktor\",\"role_en\":\"Mechanical Designer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "szymon-galadyk",
     "name": "Szymon Gaładyk",
-    "role": {
-      "pl": "Konstruktor",
-      "en": "Mechanical Designer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Konstruktor",
+    "role_en": "Mechanical Designer",
+    "bio_pl": "Cześć, jestem Szymon, studiuję Lotnictwo i Kosmonautykę na Politechnice Warszawskiej. W kole jestem członkiem zespołu konstrukcyjnego odpowiedzialnego za bezzałogowy statek powietrzny przystosowany do operowania w stratosferze - drona o nazwie HawkEye. Projektowanie i budowa to dla mnie możliwość poszerzania i wykorzystywania już nabytej wiedzy w praktyce. W czasie wolnym po prostu wsiadam na rower. Moją odskocznią od sfery inżynieryjnej jest kolarstwo grawitacyjne.",
+    "bio_en": "Hi, my name is Szymon and I study Aerospace Engineering at Warsaw University of Technology. In the club, I work on the mechanical design of HawkEye, a drone built to operate in the stratosphere. This project allows me to take what I learn in class and apply it to real-world challenges. When I'm not doing engineering, I just hop on my bike. Freeride is my favorite way to clear my head.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/szymon-ga%C5%82adyk-74725744a/\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136038/kn-spa-i-blsps/members/szymon-galadyk-profile-20261201.jpg",
+    "sort_order": 33,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Konstruktor\",\"role_en\":\"Mechanical Designer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "szymon-hejduk",
     "name": "Szymon Hejduk",
-    "role": {
-      "pl": "Elektronik",
-      "en": "Electronics Engineer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Elektronik",
+    "role_en": "Electronics Engineer",
+    "bio_pl": "Jestem studentem III roku na Uniwersytecie Warszawskim gdzie studiuję informatykę i fizykę (ścieżka indywidualna) w ramach koelgium MISMaP. W KN SPA zajmuję się elektroniką w projekcie \"STRATO\" W wolnym czasie(ciekawy koncept) czytam i uczę się losowych rzeczy. Interesuje się fizyką teoretyczną i cyberbezpieczeństwem. Poza tym lubie chodzić po górach i grać na gitarze.",
+    "bio_en": "I am a third-year student at the University of Warsaw, where I am pursuing an individual study program in computer science and physics through the MISMaP College. Within the KN SPA, I work on electronics for the \"STRATO\" project. In my free time(an interesting concept in itself)I read and learn about all sorts of random things. I am interested in theoretical physics and cybersecurity. Beyond that, I enjoy hiking in the mountains and playing the guitar.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/szymon-hejduk/\"}]",
+    "photo_url": "",
+    "sort_order": 34,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Elektronik\",\"role_en\":\"Electronics Engineer\"}]",
+    "is_active": 1,
+    "show_photo": 0,
+    "profile_enabled": 1
   },
   {
     "id": "hanna-marszalek",
     "name": "Hanna Marszałek",
-    "role": {
-      "pl": "Programistka",
-      "en": "Developer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Programistka",
+    "role_en": "Developer",
+    "bio_pl": "Jestem studentką pierwszego roku magisterskich studiów informatycznych na Uniwersytecie Warszawskim, na specjalizacji systemy informatyczne. W 2026 roku ukończyłam studia licencjackie z informatyki w ramach kolegium MISMaP, gdzie dodatkowo realizowałam przedmioty z fizyki i matematyki. Interesują mnie systemy rozproszone oraz programowanie bliskie sprzętowi. Od niedawna jestem członkiem KN SPA, gdzie uczestniczę w projekcie Hawk Eye, którego celem jest budowa drona stratosferycznego (HAPS). Odpowiadam za komunikację oraz za zapewnienie, by dron potrafił samodzielnie reagować na sytuacje awaryjne, takie jak utrata łączności.",
+    "bio_en": "Software Engineer and Master's student in Computer Science at the University of Warsaw, specializing in Information Systems. Graduated in 2026 with a Bachelor's degree in Computer Science from the MISMaP program (Interdisciplinary Studies in Mathematics and Natural Sciences), with additional coursework in physics and mathematics. My interests include distributed systems and low-level and embedded programming. I am a member of the KN SPA student society, where I work on Hawk Eye, a project building a stratospheric drone (HAPS). I am responsible for implementing communication and the failsafe mechanisms required for the platform to operate reliably.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/hmarszalek/\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571365/kn-spa-i-blsps/members/hanna-marszalek-profile-20261206.jpg",
+    "sort_order": 35,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Programistka\",\"role_en\":\"Developer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "anna-szkolska",
     "name": "Anna Szkólska",
-    "role": {
-      "pl": "Programistka",
-      "en": "Developer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Programistka",
+    "role_en": "Developer",
+    "bio_pl": "Hej, nazywam się Ania, studiuję intormatykę na Wydziale Matematyki, Informatyki i Mechaniki Uniwersytetu Warszawskiego. W kole jestem częścią zespołu software'owego w projekcie HawkEye/Strato, aktualnie zajmuję się sterowaniem dronem. W wolnym czasie gram w planszówki i szydełkuję.",
+    "bio_en": "Hi, my name is Ania, I'm a computer science student at Faculty of Mathematics, Informatics and Mechanics at University of Warsaw. I'm part of the software team in the HawkEye/Strato project, right now working on the drone controlling system. In my free time I like to play board games and crochet.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/anna-szkolska\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/annaszkol\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571367/kn-spa-i-blsps/members/anna-szkolska-profile-20261206.jpg",
+    "sort_order": 36,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Programistka\",\"role_en\":\"Developer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "ksawier-krajewski",
     "name": "Ksawier Krajewski",
-    "role": {
-      "pl": "Programista",
-      "en": "Developer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Programista",
+    "role_en": "Developer",
+    "bio_pl": "Jestem studentem II roku Informatyki na Uniwersytecie Warszawskim. W kole współtworzę oprogramowanie dla projektu Hawk Eye, gdzie zajmuję się komunikacją między komputerem pokładowym a kontrolerem lotu oraz implementacją logiki misji autonomicznych (start, przelot po trasie i lądowanie).",
+    "bio_en": "I am a second-year Computer Science student at the University of Warsaw. Within the student club, I co-develop software for the Hawk Eye project, focusing on communication between the onboard computer and the flight controller, as well as implementing autonomous mission logic (takeoff, waypoint navigation, and landing).",
+    "socials": "[]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571364/kn-spa-i-blsps/members/ksawier-krajewski-profile-20261206.jpg",
+    "sort_order": 37,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Programista\",\"role_en\":\"Developer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "patryk-izbicki",
     "name": "Patryk Iżbicki",
-    "role": {
-      "pl": "Programista",
-      "en": "Developer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Programista",
+    "role_en": "Developer",
+    "bio_pl": "Nazywam się Patryk i studiuję informatykę na 1. roku na Uniwersytecie Kardynała Stefana Wyszyńskiego w Warszawie. W KN SPA zajmuję się obecnie tworzeniem oprogramowania do sterowania dronem w projekcie Hawk Eye. W wolnym czasie rozwijam swoje umiejętności z zakresu algorytmów i struktur danych.",
+    "bio_en": "My name is Patryk, and I am a first-year Computer Science student at Cardinal Stefan Wyszyński University in Warsaw. At KN SPA, I am currently working on developing drone control software for the Hawk Eye project. In my free time, I focus on improving my skills in algorithms and data structures.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/patryk-iżbicki-390793451/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/PatrykIzbicki\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136039/kn-spa-i-blsps/members/patryk-izbicki-profile-20261201.jpg",
+    "sort_order": 38,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Programista\",\"role_en\":\"Developer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "stanislaw-kropiewnicki",
     "name": "Stanisław Kropiewnicki",
-    "role": {
-      "pl": "Programista",
-      "en": "Developer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Programista",
+    "role_en": "Developer",
+    "bio_pl": "Studiuję na Politechnice Warszawskiej Kierunek Energetyka. Obecnie jestem na 5 roku studiów. W kole jestem odpowiedzialny za konstrukcję oraz kwestie logistyczno-organizacyjne w projekcie Hawk Eye. Poza działalnością kołową, jestem obecnie członkiem programu Edison w GE Vernova gdzie zdobywam praktyczne doświadczenie w przemyśle oraz poszerzam swoją wiedzę inżynierską. Jestem również stypendystą w projekcie PHASECORE na Politechnice Warszawskiej gdzie wraz z członkami zespołu zajmujemy się rozwojem nowych technologii w zakresie ogniw paliwowych wysokotemperaturowych MCFC zasilanych e-paliwami ciekłymi. Ponadto we współpracy z firmą NAPE rozwijam autorskie oprogramowanie do sterowania automatyką w wezłach cieplnych podłączonych do miejskiej sieci ciepłowniczej. W życiu prywatnym skupiam się na sporcie w tym: Judo, jazdą na rowerze szosowym oraz budowaniem sylwetki na siłowni.",
+    "bio_en": "I am a fifth-year Power Engineering student at the Warsaw University of Technology. Within my student research group, I am responsible for the design, as well as the logistics and organization, of the \"Hawk Eye\" project. Beyond my work with the group, I am a participant in the Edison program at GE Vernova, where I am gaining practical industry experience and expanding my engineering knowledge. I am also a scholarship recipient for the PHASECORE project at the Warsaw University of Technology, where, together with my team, I work on developing new technologies for high-temperature Molten Carbonate Fuel Cells (MCFC) powered by liquid e-fuels. Furthermore, in collaboration with the company NAPE, I am developing proprietary software for the automated control of heat substations connected to the municipal district heating network. In my personal life, I focus on sports—specifically Judo, road cycling, and strength training.",
+    "socials": "[]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571364/kn-spa-i-blsps/members/stanislaw-kropiewnicki-profile-20261206.jpg",
+    "sort_order": 39,
+    "assignments": "[{\"group\":\"hawk-eye\",\"role_pl\":\"Programista\",\"role_en\":\"Developer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "jakub-gorzelany",
     "name": "Jakub Gorzelany",
-    "role": {
-      "pl": "Operations Coordinator",
-      "en": "Operations Coordinator"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Operations Coordinator",
+    "role_en": "Operations Coordinator",
+    "bio_pl": "Jestem studentem IV roku fizyki na Uniwersytecie Warszawskim. W KN SPA działam od 2026 roku w pionie promocji, pomagając w pozyskiwaniu sponsorów, rozliczeniach finansowych i działaniach promocyjnych. Interesuję się fizyką teoretyczną, sportem i branżą technologiczną.",
+    "bio_en": "I am a fourth-year physics student at the University of Warsaw. I have been a member of KN SPA's promotion team since 2026, helping secure sponsors, manage finances, and coordinate outreach. I am interested in theoretical physics, sports, and the tech industry.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/jakub-gorzelany-411908346/\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571363/kn-spa-i-blsps/members/jakub-gorzelany-profile-20261206.jpg",
+    "sort_order": 40,
+    "assignments": "[{\"group\":\"business\",\"role_pl\":\"Operations Coordinator\",\"role_en\":\"Operations Coordinator\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "maciej-jakubowski",
     "name": "Maciej Jakubowski",
-    "role": {
-      "pl": "Finance Manager",
-      "en": "Finance Manager"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Finance Manager",
+    "role_en": "Finance Manager",
+    "bio_pl": "Studiuję Finanse Biznesu i Rachunkowość na Uniwersytecie Warszawskim. W KN SPA odpowiadam za kwestie finansowe oraz formalne – kontroluję budżet, rozliczam realizowane przez nas projekty, a także prowadzę procedury związane z zamówieniami publicznymi. Dzięki temu usprawniam codzienne funkcjonowanie koła i dbam o to, by zespoły projektowe mogły w pełni skupić się na części merytorycznej i technicznej.",
+    "bio_en": "I study Business Finance and Accounting at the University of Warsaw. At KN SPA, I am responsible for financial and formal matters – I control the budget, settle the projects we carry out, and handle public procurement procedures. Thanks to this, I improve the daily functioning of the club and make sure that our project teams can fully focus on the core and technical parts of their work.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/maciej-jakubowski-5735ba404/\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136039/kn-spa-i-blsps/members/maciej-jakubowski-profile-20261201.jpg",
+    "sort_order": 41,
+    "assignments": "[{\"group\":\"business\",\"role_pl\":\"Finance Manager\",\"role_en\":\"Finance Manager\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "antoni-just",
     "name": "Antoni Just",
-    "role": {
-      "pl": "PR Manager",
-      "en": "PR Manager"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "PR Manager",
+    "role_en": "PR Manager",
+    "bio_pl": "Jestem studentem III roku zarządzania na Wydziale Zarządzania Uniwersytetu Warszawskiego. W KN SPA pełnię funkcję PR Managera i dbam o to, by o naszych projektach, autonomicznych dronach i robotach działających od dna oceanu po stratosferę, usłyszał świat. Odpowiadam za wizerunek koła, nawiązuję współprace z firmami i instytucjami oraz opowiadam historie ludzi, którzy stoją za naszymi technologiami. Fascynuje mnie geopolityka i to, jak technologia zmienia układ sił na świecie i kierunek globalnej gospodarki. Dlatego intensywnie rozwijam się w zaawansowanej pracy z systemami AI: buduję własnych agentów i automatyzacje, które przejmują powtarzalną pracę. Poza kołem gram w tenisa, wspinam się, trenuję siłowo, oglądam dobre kino i czytam książki, szczególnie biografie ludzi, którzy zaczynali od zera i zmienili całe branże. Moim celem jest zobaczyć jak najwięcej świata i zbudować własny startup technologiczny, który rozwiązuje prawdziwe problemy.",
+    "bio_en": "I am a third-year Management student at the Faculty of Management, University of Warsaw. At KN SPA, I serve as PR Manager, making sure the world hears about our projects: autonomous drones and robots that operate from the ocean floor to the stratosphere. I shape the club's image, build partnerships with companies and institutions, and tell the stories of the people behind our technology. I am fascinated by geopolitics and by how technology shifts the global balance of power and the direction of the world economy. That is why I am intensively developing advanced skills in working with AI systems, building my own agents and automations that take over repetitive work. Outside the club, I play tennis, climb, do strength training, watch great films and read books, especially biographies of people who started from scratch and transformed entire industries. My goal is to see as much of the world as possible and to build my own tech startup that solves real problems.",
+    "socials": "[]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136040/kn-spa-i-blsps/members/antoni-just-profile-20261201.jpg",
+    "sort_order": 42,
+    "assignments": "[{\"group\":\"business\",\"role_pl\":\"PR Manager\",\"role_en\":\"PR Manager\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "iga-ochman",
     "name": "Iga Ochman",
-    "role": {
-      "pl": "Social Media Manager",
-      "en": "Social Media Manager"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Social Media Manager",
+    "role_en": "Social Media Manager",
+    "bio_pl": "Jestem studentką trzeciego roku zarządzania na Wydziale Zarządzania Uniwersytetu Warszawskiego. W KN SPA działam w pionie promocji, gdzie zajmuję się marketingiem, komunikacją oraz budowaniem wizerunku koła w przestrzeni internetowej. Odpowiadam za tworzenie treści i materiałów promocyjnych, dbając o spójny i atrakcyjny sposób prezentowania działalności oraz inicjatyw koła. Interesuję się światem biznesu i finansów, a także zagadnieniami związanymi z funkcjonowaniem współczesnych przedsiębiorstw. Szczególnie ciekawi mnie rozwój nowych technologii oraz ich zastosowanie w praktyce. Działalność w kole pozwala mi poszerzać wiedzę o technicznych aspektach innowacji i lepiej poznawać połączenie świata biznesu z inżynierią.",
+    "bio_en": "I am a third-year Management student at the Faculty of Management, University of Warsaw. As a member of KN SPA, I am part of the Promotion Team, where I focus on marketing, communications and building the association’s online presence. I am responsible for creating content and promotional materials, ensuring that the association’s activities and initiatives are presented in a consistent and engaging way. I have a strong interest in business and finance, as well as in understanding how modern companies operate. I am particularly interested in the development of new technologies and their real-world applications. Being part of KN SPA gives me the opportunity to broaden my knowledge of the technical side of innovation and explore the intersection of business and engineering.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/iga-ochman-76960526a\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136041/kn-spa-i-blsps/members/iga-ochman-profile-20261201.jpg",
+    "sort_order": 43,
+    "assignments": "[{\"group\":\"business\",\"role_pl\":\"Social Media Manager\",\"role_en\":\"Social Media Manager\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   },
   {
     "id": "izabela-grodek",
     "name": "Izabela Gródek",
-    "role": {
-      "pl": "Visual Designer",
-      "en": "Visual Designer"
-    },
-    "photo": "",
-    "photoUrl": ""
+    "role_pl": "Visual Designer",
+    "role_en": "Visual Designer",
+    "bio_pl": "",
+    "bio_en": "",
+    "socials": "[]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571362/kn-spa-i-blsps/members/izabela-grodek-profile-20261206.jpg",
+    "sort_order": 44,
+    "assignments": "[{\"group\":\"business\",\"role_pl\":\"Visual Designer\",\"role_en\":\"Visual Designer\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 0
+  },
+  {
+    "id": "mateusz-weglarz",
+    "name": "Mateusz Węglarz",
+    "role_pl": "Research",
+    "role_en": "Research",
+    "bio_pl": "Hej, nazywam się Mateusz i jestem studentem 1 roku matematyki na Uniwersytecie Warszawskim. W KN SPA zajmuję sie researchem związanym z wykorzystaniem Gaussian Splattingu w uczeniu maszynowym w projekcie BlueSpark. Z działów matematyki najbardziej interesuję się teoretyczną, jak i stosowaną algebrą liniową. W wolnym czasie lubię poczytać jakąś książke albo popływać, zależy od humoru.",
+    "bio_en": "Hi, my name is Mateusz and I'm first-year mathemathics student at University of Warsaw. At KN SPA, I'm doing research on using Gaussian Splatting in machine learning as part of the BlueSpark project. I'm interested in both theoretical and applied linear algebra. In my free time, I like to read a book or go for a swim, depending on my mood.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/mateusz-w%C4%99glarz-396887450/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/sudokuu103\"}]",
+    "photo_url": "",
+    "sort_order": 100,
+    "assignments": "[{\"group\": \"bluespark-research\", \"role_pl\": \"Research\", \"role_en\": \"Research\"}]",
+    "is_active": 1,
+    "show_photo": 0,
+    "profile_enabled": 1
+  },
+  {
+    "id": "matylda-koprowska",
+    "name": "Matylda Koprowska",
+    "role_pl": "Research",
+    "role_en": "Research",
+    "bio_pl": "Jestem studentką informatyki na Wydziale Matematyki, Informatyki i Mechaniki Uniwersytetu Warszawskiego. W kole należę do zespołu badawczego projektu BlueSpark, badającego zastosowanie techniki Gaussian Splatting w uczeniu maszynowym. Interesuję się teorią współbieżności i ML. Poza tym jestem członkiem chóru MIMUW, a wolnym czasie lubię czytać książki.",
+    "bio_en": "I am a student of Computer Science at the Warsaw University. In the SPA Scientific Club I am a part of Bluespark research team, which explores the usage of the Gaussian Splatting method in machine learning. I am interested in concurrency theory and ML. Additionally, I attend to Mathematics Faculty Choir and in my spare time I enjoy reading books.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/matylda-koprowska-39a4b43a4/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/tilania649\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796571368/kn-spa-i-blsps/members/matylda-koprowska-profile-20261206.jpg",
+    "sort_order": 101,
+    "assignments": "[{\"group\": \"bluespark-research\", \"role_pl\": \"Research\", \"role_en\": \"Research\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
+  },
+  {
+    "id": "maciej-owczarzak",
+    "name": "Maciej Owczarzak",
+    "role_pl": "Research",
+    "role_en": "Research",
+    "bio_pl": "Cześć, jestem Maciej i jestem studentem 2. roku informatyki na Uniwersytecie Warszawskim. W KN SPA jestem członkiem zespołu badawczego projektu BlueSpark, gdzie zajmujemy się zastosowaniem Gaussian Splattingu do trenowania modeli uczenia maszynowego. W wolnym czasie gram w szachy i czytam.",
+    "bio_en": "Hi! My name is Maciej and I am a second year Computer Science student at the University of Warsaw. At the SPA Scientific Club I am a member of the BlueSpark research team, where we explore the use of Gaussian Splatting for training machine learning models. In my spare time I like to read and play chess.",
+    "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/m-owczarzak/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/OMaciej\"}]",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796136043/kn-spa-i-blsps/members/maciej-owczarzak-profile-20261201.jpg",
+    "sort_order": 102,
+    "assignments": "[{\"group\": \"bluespark-research\", \"role_pl\": \"Research\", \"role_en\": \"Research\"}]",
+    "is_active": 1,
+    "show_photo": 1,
+    "profile_enabled": 1
   }
 ]

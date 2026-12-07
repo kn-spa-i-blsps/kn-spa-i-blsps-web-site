@@ -67,7 +67,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     padding:12px max(16px, env(safe-area-inset-right,0px)) 20px max(16px, env(safe-area-inset-left,0px));max-height:calc(100vh - 72px);overflow:auto}
   .nav.open{display:flex}
   .menu{position:static;width:auto;box-shadow:none;border:0;padding:0 0 0 8px;background:none}
-  .lang{align-self:flex-start;margin:10px 0 0 6px}
+  .bar .wrap{gap:12px}
+  .lang{align-self:center;margin:0;flex-shrink:0;min-height:40px}
 }
 
 /* ---------- views ---------- */
@@ -184,8 +185,20 @@ section.blk{padding-block:88px}
 /* team */
 .tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .person{display:flex;flex-direction:column;gap:12px}
+a.person{color:inherit;text-decoration:none;border-radius:16px}
+a.person:hover b{color:var(--c)}
+a.person:focus-visible{outline:2px solid var(--c);outline-offset:6px}
+.prof>.ph{overflow:hidden;border-radius:16px}
+.prof>.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.prof>.team-photo-placeholder img{width:65%;height:auto;max-width:200px;max-height:200px;object-fit:contain}
+.links.profile-socials a{width:50px;height:50px;padding:0;justify-content:center}
+.links.profile-socials svg{width:26px;height:26px;flex-shrink:0}
+.ph.member-photo{padding:0;border:0;background:none}
+.profile-socials a:focus-visible{outline:2px solid var(--c);outline-offset:3px}
 .person .ph{aspect-ratio:4/5;height:auto}
-.person .team-photo-placeholder{background:var(--card);background:linear-gradient(145deg,color-mix(in srgb,var(--c,var(--kn)) 16%,var(--deep)),color-mix(in srgb,var(--c,var(--kn)) 5%,var(--deep)));border:1px solid color-mix(in srgb,var(--c,var(--kn)) 30%,var(--line))}
+.person .ph,.prof>.ph{position:relative;aspect-ratio:4/5;min-height:0;overflow:hidden;border-radius:16px}
+.person .member-photo img,.prof>.member-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.team-photo-placeholder{background:var(--card);background:linear-gradient(145deg,color-mix(in srgb,var(--c,var(--kn)) 16%,var(--deep)),color-mix(in srgb,var(--c,var(--kn)) 5%,var(--deep)));border:1px solid color-mix(in srgb,var(--c,var(--kn)) 30%,var(--line))}
 .person .team-photo-placeholder img{width:65%;height:auto;max-width:160px;max-height:160px;object-fit:contain}
 
 .person b{font-family:var(--display);font-size:19px}
@@ -401,6 +414,23 @@ footer a:hover{color:var(--ink)}
 .lang span:nth-child(2){padding:5px 1px}
 html[lang="en"] .hero .eyebrow{white-space:nowrap;width:max-content;max-width:none}
 @media(max-width:700px){html[lang="en"] .hero .eyebrow{white-space:normal;width:auto}}
+
+/* Photo viewer: complete image fitted to the screen, with keyboard navigation. */
+.photo-enlarge{cursor:pointer}
+.photo-enlarge:focus-visible{outline:3px solid var(--kn);outline-offset:3px}
+#photo-viewer{position:fixed;inset:0;width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:16px;border:0;background:#06121bf5;color:#fff;overflow:hidden}
+#photo-viewer::backdrop{background:#000c}
+#photo-viewer[open]{display:flex;flex-direction:column;gap:12px}
+.photo-viewer-toolbar{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-shrink:0}
+.photo-viewer-toolbar button,#photo-viewer .photo-step{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px 14px;border:1px solid #ffffff50;border-radius:10px;color:#fff;background:#142b40;font:inherit;cursor:pointer}
+#photo-viewer button:focus-visible{outline:3px solid #40c9f3;outline-offset:3px}
+.photo-viewer-stage{display:flex;align-items:center;justify-content:center;gap:12px;min-height:0;flex:1}
+.photo-viewer-image-area{min-width:0;min-height:0;height:100%;flex:1;display:flex;align-items:center;justify-content:center;overflow:auto;overscroll-behavior:contain}
+#photo-viewer-img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;cursor:default}
+#photo-viewer-caption{flex-shrink:0;text-align:center;font-size:15px;line-height:1.4;margin:0;max-height:12vh;overflow:auto}
+#photo-viewer [hidden]{display:none!important}
+@media(max-width:620px){#photo-viewer{padding:10px}.photo-viewer-stage{gap:4px}#photo-viewer .photo-step{min-width:36px;padding:6px}.photo-viewer-toolbar button{font-size:14px}}
+
 </style></head><body>
 
 <header class="bar">
@@ -607,6 +637,7 @@ html[lang="en"] .hero .eyebrow{white-space:nowrap;width:max-content;max-width:no
 const BOOTSTRAP=__WEBSITE_BOOTSTRAP__;
 const TEST_ICONS=BOOTSTRAP.site.icons;
 const memberPhotos=new Map(Object.entries(BOOTSTRAP.photos));
+const PROFILES=BOOTSTRAP.profiles||{};
 const P=BOOTSTRAP.P;
 const ORDER=BOOTSTRAP.ORDER;
 const GK={bluespark:"bs","snows-eye":"se",musc:"mu",flysearch:"fs","hawk-eye":"he"};
@@ -619,8 +650,8 @@ const POSTS=BOOTSTRAP.POSTS;
 const TEAM=BOOTSTRAP.TEAM;
 const slugify=t=>t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ł/g,"l").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const PEOPLE={};
-TEAM.forEach(g=>{g.people=g.people.map(([n,r],i)=>{
-  const slug=n.startsWith("[")?`${g.id}-${i+1}`:slugify(n);
+TEAM.forEach(g=>{g.people=g.people.map(([n,r,id],i)=>{
+  const slug=id||(n.startsWith("[")?`${g.id}-${i+1}`:slugify(n));
   const person=PEOPLE[slug]||(PEOPLE[slug]={n,slug,roles:[]});
   person.roles.push({g,r});
   return {n,r,slug,g};
@@ -646,48 +677,48 @@ $("#pgrid").innerHTML=ORDER.map(k=>`<a class="pcard" href="${routeUrl(k)}" style
 $("#fproj").innerHTML=ORDER.map(k=>`<li><a href="${routeUrl(k)}">${esc(P[k].name)}</a></li>`).join("");
 renderContactSocials();
 function renderTeam(){
-$("#team").innerHTML=TEAM.map(g=>`<div class="${g.parent?"subgrp":""}" style="--c:${g.c}"><div class="gt">${P[g.id]?`<img class="gsym" src="${P[g.id].logo}" alt="">`:"<i></i>"}<div>${g.parent?`<p class="label" style="color:var(--c)">${esc(g.parent)}</p>`:""}<h3>${esc(g.g)}</h3>${g.sub?`<p style="color:var(--muted);font-size:15px;margin-top:4px">${esc(g.sub)}</p>`:""}</div></div><div class="tgrid${g.cols===5?" five":""}">${g.people.map(p=>`<div class="person">${personPhoto(p)}<b>${esc(p.n)}</b><span>${esc(p.r)}</span></div>`).join("")}</div></div>`).join("");
+$("#team").innerHTML=TEAM.map(g=>`<div class="${g.parent?"subgrp":""}" style="--c:${g.c}"><div class="gt">${P[g.id]?`<img class="gsym" src="${P[g.id].logo}" alt="">`:"<i></i>"}<div>${g.parent?`<p class="label" style="color:var(--c)">${esc(g.parent)}</p>`:""}<h3>${esc(g.g)}</h3>${g.sub?`<p style="color:var(--muted);font-size:15px;margin-top:4px">${esc(g.sub)}</p>`:""}</div></div><div class="tgrid${g.cols===5?" five":""}">${g.people.map(p=>personTile(p,g.c)).join("")}</div></div>`).join("");
 }
 renderTeam();
 
-const LINKS=[["LinkedIn","linkedin.com/in/…"],["GitHub","github.com/…"],["Strona / portfolio","…"]];
+function profileSocialIcon(link){
+  const host=new URL(link.url).hostname.replace(/^www\./,'');
+  const known=host==='linkedin.com'?'LinkedIn':host==='github.com'?'GitHub':host==='facebook.com'?'Facebook':host==='instagram.com'?'Instagram':null;
+  const icon=SOC.find(row=>row[0]===known)?.[3]||'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a18 18 0 0 1 0 18 18 18 0 0 1 0-18"/>';
+  return `<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(link.label)}" title="${esc(link.label)}"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icon}</svg></a>`;
+}
 function renderPerson(slug){
-  const p=PEOPLE[slug]; if(!p){navigateKey("zespol",true);return;}
+  const p=PEOPLE[slug],profile=PROFILES[slug];if(!p||!profile){navigateKey("zespol",true);return;}
   const g0=p.roles[0].g;
-  const mates=g0.people.filter(x=>x.slug!==slug);
+  const bio=profile.bio[articleLanguage]||profile.bio.pl;
   $("#v-osoba").innerHTML=`<section class="blk" style="--c:${g0.c};--acc:${g0.c}"><div class="wrap">
     <a class="back" href="/zespol">← Zespół</a>
     <div class="prof" style="margin-top:32px">
-      <div class="ph">${camIcon}Zdjęcie profilowe</div>
+      ${personPhoto({...p,g:g0})}
       <div>
-        <div style="display:flex;flex-wrap:wrap;gap:8px">${p.roles.map(({g})=>`<span class="chip" style="--c:${g.c}">${g.parent?g.parent+" · ":""}${esc(g.g)}</span>`).join("")}</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">${p.roles.map(({g})=>`<span class="chip" style="--c:${g.c}">${esc((g.parent?g.parent+" · ":"")+g.g)}</span>`).join("")}</div>
         <h1>${esc(p.n)}</h1>
-        <div class="roles">${p.roles.map(({g,r})=>`<p class="role"><span style="color:${g.c}">${g.parent?g.parent+" · ":""}${esc(g.g)}:</span> ${esc(r)}</p>`).join("")}</div>
-        <div class="bio" hidden data-profile-draft>
-          <p class="todo">[Krótki opis: kierunek i rok studiów, czym zajmuje się w kole, za co odpowiada w projekcie.]</p>
-          <p class="todo">[Opcjonalnie: zainteresowania, osiągnięcia, ulubiony moment z życia koła.]</p>
-        </div>
-        <div class="links" hidden data-profile-draft>${LINKS.map(([l,h])=>`<a href="/zespol">${l}<span>${h}</span></a>`).join("")}</div>
-        <p hidden data-profile-draft style="margin-top:12px;font-size:14px;color:var(--dim)">Każda osoba wstawia tylko te linki, które chce pokazać.</p>
+        <div class="roles">${p.roles.map(({g,r})=>`<p class="role"><span style="color:${g.c}">${esc((g.parent?g.parent+" · ":"")+g.g)}:</span> ${esc(r)}</p>`).join("")}</div>
+        <div class="bio" data-no-translate lang="${articleLanguage}">${bio.split(/\n\s*\n/).map(text=>`<p>${esc(text).replace(/\n/g,'<br>')}</p>`).join('')}</div>
+        ${profile.socials.length?`<div class="links profile-socials" data-no-translate>${profile.socials.map(profileSocialIcon).join('')}</div>`:''}
       </div>
     </div>
-    ${mates.length?`<div style="margin-top:80px">
-      <p class="eyebrow">Zobacz też: ${g0.parent?g0.parent+" · ":""}${g0.g}</p>
-      <div class="tgrid" style="margin-top:20px">${mates.map(m=>personTile(m,g0.c)).join("")}</div>
-    </div>`:""}
   </div></section>`;
 }
 
 function personPhoto(person){
   const photo=memberPhotos.get(person.n);
-  if(photo)return `<div class="ph"><img src="${esc(photo)}" alt="${esc(person.n)}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>`;
+  if(photo)return `<div class="ph member-photo"><img src="${esc(photo)}" alt="${esc(person.n)}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>`;
   const groupId=person.g?.id||'';
-  const project=P[groupId]||P[groupId.replace(/-research$/,'')];
+  const project=groupId==='zarzad'?null:(P[groupId]||P[groupId.replace(/-research$/,'')]||(PEOPLE[person.slug]?.roles||[]).map(({g})=>P[g.id]||P[g.id.replace(/-research$/,'')]).find(Boolean));
   const logo=project?.logo||document.querySelector('.brand img')?.getAttribute('src')||TEST_ICONS.club;
-  return `<div class="ph team-photo-placeholder"><img src="${esc(logo)}" alt="" aria-hidden="true" loading="lazy"></div>`;
+  return `<div class="ph team-photo-placeholder" style="--c:${esc(project?.c||'var(--kn)')}"><img src="${esc(logo)}" alt="" aria-hidden="true" loading="lazy"></div>`;
 }
 
-function personTile(m,c){return `<div class="person" style="--c:${c}">${personPhoto(m)}<b>${esc(m.n)}</b><span>${esc(m.r)}</span></div>`;}
+function personTile(m,c){
+ const linked=!!PROFILES[m.slug],tag=linked?'a':'div';
+ return `<${tag} class="person" style="--c:${c}"${linked?` href="${routeUrl('osoba-'+m.slug)}"`:''}>${personPhoto(m)}<b>${esc(m.n)}</b><span>${esc(m.r)}</span></${tag}>`;
+}
 
 let articleLanguage="pl";
 const SITE_EN=BOOTSTRAP.translations;
@@ -825,13 +856,14 @@ function routeUrl(key){
   if(pages[key])return pages[key];
   if(P[key])return '/projekty/'+encodeURIComponent(key);
   if(key.startsWith('artykul-')&&POSTS.some(post=>post.id===key.slice(8)))return '/aktualnosci/'+encodeURIComponent(key.slice(8));
-  if(key.startsWith('osoba-'))return '/zespol';
+  if(key.startsWith('osoba-')&&PROFILES[key.slice(6)])return '/zespol/'+encodeURIComponent(key.slice(6));
   return null;
 }
 function keyForPath(path){
   try{path=decodeURIComponent(path).replace(/\/$/,'')||'/';}catch{return null;}
   const pages={'/':'start','/zespol':'zespol','/partnerzy':'partnerzy','/kontakt':'kontakt','/aktualnosci':'newsroom','/projekty':'projekty-home'};
   if(pages[path])return pages[path];
+  if(path.startsWith('/zespol/')&&PROFILES[path.slice(8)])return 'osoba-'+path.slice(8);
   if(path.startsWith('/projekty/')&&P[path.slice(10)])return path.slice(10);
   if(path.startsWith('/aktualnosci/')&&POSTS.some(post=>post.id===path.slice(13)))return 'artykul-'+path.slice(13);
   return null;
@@ -854,6 +886,7 @@ function updatePageTitle(){
   const labels={start:"Strona główna",kontakt:"Kontakt",partnerzy:"Partnerzy",zespol:"Zespół",newsroom:"Aktualności","projekty-home":"Projekty"};
   let title=labels[hash]||"Strona główna";
   if(P[hash])title=P[hash].name;
+  else if(hash.startsWith("osoba-"))title=PROFILES[hash.slice(6)]?.name||title;
   else if(hash.startsWith("artykul-")){
     const post=POSTS.find(post=>post.id===hash.slice(8));
     if(post)title=articleView(post).t;
@@ -870,16 +903,17 @@ function updatePageTitle(){
 }
 
 function route(){
+  closePhotoViewer();
   let h=routeKey();
   let view, scrollTo=null;
   if(SIMPLE[h]) view=SIMPLE[h];
   else if(P[h]){renderProject(h);view="v-projekt";}
   else if(h.startsWith("artykul-")){renderArticle(h.slice(8));view="v-artykul";}
-  else if(h.startsWith("osoba-")){navigateKey("zespol",true);return;}
+  else if(h.startsWith("osoba-")){renderPerson(h.slice(6));view="v-osoba";}
   else if(h==="newsroom"||h==="projekty-home"){view="v-start";scrollTo=h;}
   else view="v-start";
   document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id===view));
-  document.querySelectorAll(".nav>a").forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")===routeUrl(h.startsWith("artykul-")?"newsroom":h)));
+  document.querySelectorAll(".nav>a").forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")===routeUrl(h.startsWith("artykul-")?"newsroom":h.startsWith("osoba-")?"zespol":h)));
   $("#dd").classList.toggle("on",!!P[h]);
   updatePageTitle();
   applyManagedContent();
@@ -909,6 +943,18 @@ document.addEventListener("click",e=>{if(!e.target.closest("#dd")&&window.innerW
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenus();});
 $("#burger").addEventListener("click",()=>{const o=!$("#nav").classList.contains("open");$("#nav").classList.toggle("open",o);$("#burger").setAttribute("aria-expanded",o);$("#menu").hidden=false;});
 window.addEventListener("resize",()=>{ if(window.innerWidth<=960) $("#menu").hidden=false; else if(!$("#dd").classList.contains("open")) $("#menu").hidden=true; });
+// Keep the same language button beside the brand on mobile and in desktop navigation.
+function positionLanguageToggle(){
+  const button=document.getElementById('lang-toggle');
+  const nav=document.getElementById('nav');
+  const brand=document.querySelector('header .brand');
+  if(window.innerWidth<=960){
+    if(button.parentElement!==brand.parentElement)brand.after(button);
+  }else if(button.parentElement!==nav)nav.append(button);
+}
+positionLanguageToggle();
+window.addEventListener('resize',positionLanguageToggle);
+
 // Site language selection
 
 function applyManagedContent(){
@@ -952,6 +998,7 @@ function setArticleLanguage(language){
   const hash=routeKey();
   if(hash.startsWith("artykul-"))renderArticle(hash.slice(8));
   else if(P[hash])renderProject(hash);
+  else if(hash.startsWith("osoba-"))renderPerson(hash.slice(6));
   updatePageTitle();
   applyManagedContent();
   requestAnimationFrame(resizeMessageField);
@@ -1028,5 +1075,66 @@ renderManagedMedia();
 route();
 siteLanguageObserver=new MutationObserver(()=>applySiteLanguage());
 applySiteLanguage();
+
+// One delegated viewer supports photos loaded by SPA navigation and language changes.
+const photoSelector='.gal img,.article .body img';
+const photoViewer=document.createElement('dialog');
+photoViewer.id='photo-viewer';photoViewer.setAttribute('data-no-translate','');photoViewer.setAttribute('aria-label','Podgląd zdjęcia');
+photoViewer.innerHTML=`<div class="photo-viewer-toolbar"><button type="button" id="photo-close" autofocus></button></div><div class="photo-viewer-stage"><button type="button" class="photo-step" id="photo-prev">←</button><div class="photo-viewer-image-area"><img id="photo-viewer-img" alt=""></div><button type="button" class="photo-step" id="photo-next">→</button></div><p id="photo-viewer-caption" aria-live="polite"></p>`;
+document.body.append(photoViewer);
+const viewerImage=photoViewer.querySelector('#photo-viewer-img'),viewerArea=photoViewer.querySelector('.photo-viewer-image-area');
+let viewerPhotos=[],viewerIndex=0,viewerTrigger=null,viewerScrollStyle='';
+function isViewablePhoto(img){return img.matches(photoSelector)&&!img.closest('.team-photo-placeholder,.article-logo-placeholder,.partner-logo')&&!!img.getAttribute('src');}
+function preparePhotoControls(){
+ for(const img of document.querySelectorAll(photoSelector)){
+  if(!isViewablePhoto(img))continue;
+  img.classList.add('photo-enlarge');img.tabIndex=0;img.setAttribute('role','button');
+  img.setAttribute('aria-haspopup','dialog');
+  const english=articleLanguage==='en';
+  img.setAttribute('aria-label',(english?'Enlarge photo':'Powiększ zdjęcie')+(img.alt?': '+img.alt:''));
+ }
+}
+function showViewerPhoto(index){
+ viewerIndex=(index+viewerPhotos.length)%viewerPhotos.length;const img=viewerPhotos[viewerIndex];
+ viewerImage.src=img.getAttribute('src');viewerImage.alt=img.alt||'';
+ photoViewer.querySelector('#photo-viewer-caption').textContent=(img.alt||'')+(viewerPhotos.length>1?' ('+(viewerIndex+1)+' / '+viewerPhotos.length+')':'');
+ for(const id of ['photo-prev','photo-next'])photoViewer.querySelector('#'+id).hidden=viewerPhotos.length<2;
+ viewerArea.scrollTo(0,0);
+}
+function openPhotoViewer(img){
+ if(photoViewer.open)return;
+ const gallery=img.closest('.gal,.article-gallery,.article .body');
+ viewerPhotos=gallery?[...gallery.querySelectorAll('img')].filter(isViewablePhoto):[img];
+ viewerTrigger=img;const english=articleLanguage==='en';
+ photoViewer.setAttribute('aria-label',english?'Photo preview':'Podgląd zdjęcia');
+ photoViewer.querySelector('#photo-close').textContent='×';
+ photoViewer.querySelector('#photo-close').setAttribute('aria-label',english?'Close photo preview':'Zamknij podgląd zdjęcia');
+ photoViewer.querySelector('#photo-prev').setAttribute('aria-label',english?'Previous photo':'Poprzednie zdjęcie');
+ photoViewer.querySelector('#photo-next').setAttribute('aria-label',english?'Next photo':'Następne zdjęcie');
+ showViewerPhoto(Math.max(0,viewerPhotos.indexOf(img)));
+ viewerScrollStyle=document.body.style.overflow;document.body.style.overflow='hidden';photoViewer.showModal();
+}
+function closePhotoViewer(){const dialog=document.getElementById('photo-viewer');if(dialog?.open)dialog.close();}
+photoViewer.addEventListener('close',()=>{document.body.style.overflow=viewerScrollStyle;viewerImage.removeAttribute('src');if(viewerTrigger?.isConnected)viewerTrigger.focus({preventScroll:true});viewerPhotos=[];});
+photoViewer.querySelector('#photo-close').addEventListener('click',closePhotoViewer);
+photoViewer.querySelector('#photo-prev').addEventListener('click',()=>showViewerPhoto(viewerIndex-1));
+photoViewer.querySelector('#photo-next').addEventListener('click',()=>showViewerPhoto(viewerIndex+1));
+photoViewer.addEventListener('click',event=>{if(event.target===photoViewer||event.target===viewerArea)closePhotoViewer();});
+photoViewer.addEventListener('keydown',event=>{if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();showViewerPhoto(viewerIndex+(event.key==='ArrowLeft'?-1:1));}});
+document.addEventListener('click',event=>{
+ const img=event.target.closest('img.photo-enlarge');if(!img||!isViewablePhoto(img)||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();event.stopImmediatePropagation();openPhotoViewer(img);
+},true);
+document.addEventListener('keydown',event=>{
+ if((event.key==='Enter'||event.key===' ')&&event.target.matches('img.photo-enlarge')){event.preventDefault();event.stopImmediatePropagation();openPhotoViewer(event.target);}
+},true);
+let photoControlRefreshPending=false;
+new MutationObserver(records=>{
+ if(!records.some(record=>!photoViewer.contains(record.target)))return;
+ if(photoControlRefreshPending)return;photoControlRefreshPending=true;
+ queueMicrotask(()=>{photoControlRefreshPending=false;preparePhotoControls();});
+}).observe(document.getElementById('app'),{childList:true,subtree:true});
+preparePhotoControls();
+
 </script>
 </body></html>

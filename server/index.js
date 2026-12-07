@@ -9,6 +9,7 @@ import {ensureAdminUser,syncAdminFromEnv} from './auth.js';
 import {websiteSchema} from './website-schema.js';
 import {initWebsite} from './init-website.js';
 import {getWebsite} from './website.js';
+import {hasPublicProfile} from './member-profiles.js';
 import apiRouter from './routes.js';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const app=express();
@@ -24,6 +25,7 @@ const sendWebsite=(req,res)=>{
  const bootstrap=JSON.stringify(website).replace(/</g,'\\u003c').replace(/>/g,'\\u003e').replace(/&/g,'\\u0026').replace(/\u2028/g,'\\u2028').replace(/\u2029/g,'\\u2029');
  const escape=value=>String(value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[char]));
  let title={'/':'Strona główna','/zespol':'Zespół','/partnerzy':'Partnerzy','/kontakt':'Kontakt','/aktualnosci':'Aktualności','/projekty':'Projekty'}[req.path];
+ if(req.params.memberId)title=website.profiles[req.params.memberId]?.name;
  if(req.params.projectId)title=website.P[req.params.projectId]?.name;
  if(req.params.articleId)title=website.POSTS.find(post=>post.id===req.params.articleId)?.t;
  const page=fs.readFileSync(path.join(ROOT,'index.html'),'utf8').replace('__WEBSITE_BOOTSTRAP__',()=>bootstrap).replace('<title>Strona główna | KN SPA</title>','<title>'+escape(title||'Strona główna')+' | KN SPA</title>').replace('href="https://knspa.mimuw.edu.pl/"','href="https://knspa.mimuw.edu.pl'+escape(req.path)+'"');
@@ -32,6 +34,7 @@ const sendWebsite=(req,res)=>{
 const notFound=res=>res.status(404).sendFile(path.join(ROOT,'404.html'));
 app.use(canonicalRedirect);
 app.get(['/','/kontakt','/zespol','/partnerzy','/projekty','/aktualnosci'],sendWebsite);
+app.get('/zespol/:memberId',(req,res)=>hasPublicProfile(db.prepare('SELECT * FROM members WHERE id=?').get(req.params.memberId))?sendWebsite(req,res):notFound(res));
 app.get('/projekty/:projectId',(req,res)=>db.prepare('SELECT id FROM projects WHERE id=?').get(req.params.projectId)?sendWebsite(req,res):notFound(res));
 app.get('/aktualnosci/:articleId',(req,res)=>db.prepare('SELECT id FROM news WHERE id=? AND published=1').get(req.params.articleId)?sendWebsite(req,res):notFound(res));
 app.get(['/test','/test/','/test/index.html'],(_req,res)=>res.redirect(302,'/'));

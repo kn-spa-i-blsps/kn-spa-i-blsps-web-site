@@ -833,14 +833,15 @@ async function editRedesignMember(id){
  ${inputField('Imię i nazwisko','name',r.name)}${!id?inputField('ID (np. jan-kowalski)','id'):''}
  ${inputField('Główna rola PL','role_pl',r.role_pl)}${inputField('Główna rola EN','role_en',r.role_en)}
  ${checkboxField('Widoczny w zespole','is_active',r.is_active!==0)}${checkboxField('Pokazuj zdjęcie','show_photo',r.show_photo!==0)}
+ ${checkboxField('Udostępnij profil publiczny (wymaga opisu PL)','profile_enabled',r.profile_enabled===1)}
  ${mediaField('Zdjęcie','photo_url',r.photo_url||'')}
  <h3>Przypisania do zespołów</h3><p class="form-hint">Zaznacz zespoły i wpisz rolę danej osoby w każdym z nich.</p>
  ${groups.map(g=>{const a=assigned.find(a=>a.group===g.id)||{};return `<fieldset class="editor-row member-assignment" data-group="${esc(g.id)}">${checkboxField(g.g,'assigned',!!a.group)}${inputField('Rola PL','assignment-role-pl',a.role_pl||r.role_pl)}${inputField('Rola EN','assignment-role-en',a.role_en||r.role_en)}</fieldset>`;}).join('')}
- ${pairFields('Opis profilu — zachowany, ukryty publicznie','bio',r)}${textField('Linki profilu (JSON) — ukryte publicznie','socials',r.socials||'[]')}${inputField('Kolejność','sort_order',r.sort_order??999,'number')}
+ ${pairFields('Opis profilu (widoczny po udostępnieniu)','bio',r)}${textField('Linki profilu (JSON: label, url)','socials',r.socials||'[]')}${inputField('Kolejność','sort_order',r.sort_order??999,'number')}
  `,async fd=>{
   const assignments=[...document.querySelectorAll('.member-assignment')].filter(row=>row.querySelector('[name="assigned"]').checked).map(row=>({group:row.dataset.group,role_pl:row.querySelector('[name="assignment-role-pl"]').value||fd.get('role_pl'),role_en:row.querySelector('[name="assignment-role-en"]').value||fd.get('role_en')}));
   if(fd.has('is_active')&&!assignments.length)throw Error('Przypisz widoczną osobę do przynajmniej jednego zespołu');
-  const payload={...Object.fromEntries(fd),assignments,is_active:fd.has('is_active'),show_photo:fd.has('show_photo'),sort_order:Number(fd.get('sort_order'))||0};
+  const payload={...Object.fromEntries(fd),assignments,is_active:fd.has('is_active'),show_photo:fd.has('show_photo'),profile_enabled:fd.has('profile_enabled'),sort_order:Number(fd.get('sort_order'))||0};
   await api('/admin/members'+(id?'/'+id:''),{method:id?'PUT':'POST',body:JSON.stringify(payload)});
  });bindEnhancedUploads('member');
 }
