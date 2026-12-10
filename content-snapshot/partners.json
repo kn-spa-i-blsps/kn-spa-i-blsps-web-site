@@ -142,5 +142,21 @@
     "logo": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1794770964/kn-spa-i-blsps/test/bc5b79ccf00d03ed02a2a3e1fcf4a36d2aa217657411ea074805bfee464d175b.png",
     "category": "partner",
     "sort_order": 17
+  },
+  {
+    "id": 38,
+    "name": "Zelos",
+    "url": "https://zeloscloud.io",
+    "logo": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796852368/kn-spa-i-blsps/partner/zelos/logo.svg",
+    "category": "partner",
+    "sort_order": 18
+  },
+  {
+    "id": 39,
+    "name": "JetWater.pl",
+    "url": "https://jetwater.pl",
+    "logo": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796852370/kn-spa-i-blsps/partner/jetwater/logo.png",
+    "category": "partner",
+    "sort_order": 19
   }
 ]

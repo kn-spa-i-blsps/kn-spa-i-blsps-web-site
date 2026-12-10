@@ -1,4 +1,4 @@
-# KN SPA production snapshot — 2026-12-07
+# KN SPA production snapshot — 2026-12-10
 
 Snapshot copied from the live MIMUW server to the Test branch. The website and admin panel run from knspa-web-source; Apache uses gateway.cgi to forward requests to the local Node service. Public media are hosted on Cloudinary.
 

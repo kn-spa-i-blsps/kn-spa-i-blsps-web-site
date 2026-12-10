@@ -52,11 +52,11 @@
     "bio_pl": "",
     "bio_en": "",
     "socials": "[]",
-    "photo_url": "",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/f_auto,q_auto,w_800,c_limit/kn-spa-i-blsps/members/igor-rostkowski.jpg",
     "sort_order": 3,
     "assignments": "[{\"group\":\"zarzad\",\"role_pl\":\"Wiceprezes\",\"role_en\":\"Vice President\"},{\"group\":\"musc\",\"role_pl\":\"Lider projektu · Lider sekcji elektroniki\",\"role_en\":\"Project Lead · Electronics Lead\"}]",
     "is_active": 1,
-    "show_photo": 0,
+    "show_photo": 1,
     "profile_enabled": 0
   },
   {
@@ -187,11 +187,11 @@
     "bio_pl": "",
     "bio_en": "",
     "socials": "[]",
-    "photo_url": "",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796748936/kn-spa-i-blsps/members/maciej-karwik-profile-20261208.jpg",
     "sort_order": 12,
     "assignments": "[{\"group\":\"bluespark\",\"role_pl\":\"Software Engineer\",\"role_en\":\"Software Engineer\"}]",
     "is_active": 1,
-    "show_photo": 0,
+    "show_photo": 1,
     "profile_enabled": 0
   },
   {
@@ -217,11 +217,11 @@
     "bio_pl": "Nazywam się Maciek i na trzecim roku informatyki na Uniwersytecie Warszawskim. Dołączyłem do KN SPA jako członek zespołu naukowego zajmującego się zastosowaniem Gaussian Splattingu to trenowania modeli uczenia maszynowego. Teraz jestem liderem zespołu prowadzącego dalsze badania związane z tymi zagadnieniami. W wolnym czasie zajmuję się informatyką, oraz uczę się grać na gitarze. W sumie to ostatnio nie mam wolnego czasu.",
     "bio_en": "My name is Maciek, and I'm a third-year Computer Science student at the University of Warsaw. I joined KN SPA as a member of a research team exploring the use of Gaussian Splatting for training machine learning models. I'm now leading a team conducting further research in this area.",
     "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/maciej-malewicz/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/malevitzch\"}, {\"label\": \"OpenReview\", \"url\": \"https://openreview.net/profile?id=~Maciej_Malewicz1\"}]",
-    "photo_url": "",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/v1796749351/kn-spa-i-blsps/members/maciej-malewicz-profile-20261208.jpg",
     "sort_order": 14,
     "assignments": "[{\"group\":\"bluespark-research\",\"role_pl\":\"Lider projektu · Research\",\"role_en\":\"Project Lead · Research\"}]",
     "is_active": 1,
-    "show_photo": 0,
+    "show_photo": 1,
     "profile_enabled": 1
   },
   {
@@ -247,11 +247,11 @@
     "bio_pl": "Studiuję Inżynierię Danych na trzecim roku na Politechnice Gdańskiej, gdzie jestem stypendystą rektora. W KN SPA współtworzyłem oprogramowanie dla projektu FlySearch, umożliwiające testowanie modeli wizyjno-językowych w nawigacji dronem – napisałem większość kodu pokładowego drona oraz współtworzyłem protokół komunikacji ze stacją naziemną. W ramach projektu otrzymałem stypendium NCN i byłem współautorem plakatu prezentowanego na konferencji ML in PL 2026. Obecnie w projekcie Blue Spark odpowiadam za trening i ewaluację modeli detekcji anomalii na danych podwodnych, wzbogaconych syntetycznie metodą Gaussian Splatting. Wyniki opisaliśmy w artykule przyjętym na warsztaty Marine Vision przy konferencji ECCV 2026. Pracuję jako stażysta Data Science w dataplace.ai, gdzie analizuję dane geoprzestrzenne, a wcześniej odbyłem staż jako programista Java w Sii Polska. Najwięcej satysfakcji daje mi wyjaśnianie i przewidywanie na podstawie danych zjawisk, które obserwujemy na co dzień.",
     "bio_en": "I am a third-year Data Engineering student at Gdańsk University of Technology, where I hold the Rector's Scholarship. At KN SPA, I co-developed software for the FlySearch project that enables testing vision-language models for drone navigation – I wrote most of the drone's onboard code and co-designed the communication protocol with the ground station. Within the project, I received an NCN scholarship and co-authored a poster presented at ML in PL 2026. In the Blue Spark project, I am currently responsible for training and evaluating anomaly detection models on underwater data synthetically augmented using Gaussian Splatting. We described the results in a paper accepted at the Marine Vision workshop at ECCV 2026. I work as a Data Science Intern at dataplace.ai, where I analyze geospatial data, and previously completed an internship as a Java Developer at Sii Poland. What I find most rewarding is using data to explain and predict the phenomena we observe every day.",
     "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/janmatusiak/\"}, {\"label\": \"GitHub\", \"url\": \"https://github.com/JanMatusiak\"}, {\"label\": \"OpenReview\", \"url\": \"https://openreview.net/profile?id=%7EJan_Matusiak1\"}]",
-    "photo_url": "",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/f_auto,q_auto,w_800,c_limit/kn-spa-i-blsps/members/jan-matusiak.jpg",
     "sort_order": 16,
     "assignments": "[{\"group\":\"bluespark-research\",\"role_pl\":\"Software Engineer & Research\",\"role_en\":\"Software Engineer & Research\"},{\"group\":\"flysearch\",\"role_pl\":\"Software Engineer\",\"role_en\":\"Software Engineer\"}]",
     "is_active": 1,
-    "show_photo": 0,
+    "show_photo": 1,
     "profile_enabled": 1
   },
   {
@@ -277,11 +277,11 @@
     "bio_pl": "Jestem studentem 3 roku Informatyki stosowanej na Politechnice Wrocławskiej, a od 2 lat należę do projektu MUSC, gdzie wraz z moim zespołem zajmujemy się \nalgorytami sterowania, zarówno od strony teoretycznej jak i implementacyjnej. Na ten moment udało nam się napsisać pracę naukową  i przygotowujemy się do\ntestów praktycznych. Oprócz przedmiotów ścisłych szczególnie interesuje mnie kino.",
     "bio_en": "I'm a third-year Applied Computer Science student at Wrocław University of Science and Technology. For the past two years, I've been a member of the MUSC project, where my team and I work on control algorithms, both from a theoretical and an implementation perspective. \nWe have written a research paper and are now preparing for practical tests. Besides the sciences, I'm especially interested in cinema.",
     "socials": "[{\"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/radekpalys/\"}]",
-    "photo_url": "",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/f_auto,q_auto,w_800,c_limit/kn-spa-i-blsps/members/radek-palys.jpg",
     "sort_order": 18,
     "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Lider sekcji algorytmów sterowania · Research\",\"role_en\":\"Control Algorithms Lead · Research\"}]",
     "is_active": 1,
-    "show_photo": 0,
+    "show_photo": 1,
     "profile_enabled": 1
   },
   {
@@ -382,11 +382,11 @@
     "bio_pl": "",
     "bio_en": "",
     "socials": "[]",
-    "photo_url": "",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/f_auto,q_auto,w_800,c_limit/kn-spa-i-blsps/members/wojciech-rybak.jpg",
     "sort_order": 25,
     "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Algorytmy sterowania · Research\",\"role_en\":\"Control Algorithms · Research\"}]",
     "is_active": 1,
-    "show_photo": 0,
+    "show_photo": 1,
     "profile_enabled": 0
   },
   {
@@ -397,26 +397,11 @@
     "bio_pl": "",
     "bio_en": "",
     "socials": "[]",
-    "photo_url": "",
+    "photo_url": "https://res.cloudinary.com/dsrdp5vrr/image/upload/f_auto,q_auto,w_800,c_limit/kn-spa-i-blsps/members/mikolaj-sczogiel.jpg",
     "sort_order": 26,
     "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Algorytmy sterowania · Research\",\"role_en\":\"Control Algorithms · Research\"}]",
     "is_active": 1,
-    "show_photo": 0,
-    "profile_enabled": 0
-  },
-  {
-    "id": "krzysztof-korczak",
-    "name": "Krzysztof Korczak",
-    "role_pl": "Algorytmy sterowania · Research",
-    "role_en": "Control Algorithms · Research",
-    "bio_pl": "",
-    "bio_en": "",
-    "socials": "[]",
-    "photo_url": "",
-    "sort_order": 27,
-    "assignments": "[{\"group\":\"musc\",\"role_pl\":\"Algorytmy sterowania · Research\",\"role_en\":\"Control Algorithms · Research\"}]",
-    "is_active": 1,
-    "show_photo": 0,
+    "show_photo": 1,
     "profile_enabled": 0
   },
   {
