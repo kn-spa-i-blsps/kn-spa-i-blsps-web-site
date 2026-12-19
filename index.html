@@ -4,8 +4,488 @@
 <meta name="description" content="Koło Naukowe Systemów Pomiarowych i Automatyki UW — projekty, zespół i aktualności.">
 <link id="site-favicon" rel="icon" type="image/svg+xml" href="https://res.cloudinary.com/dsrdp5vrr/image/upload/v1794771428/kn-spa-i-blsps/test/2e3779bbfe3a600e658d0aedbbe7ce034215b93b8a85a4531427522815807c96.svg">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYoK-4.woff2" crossorigin>
+<style id="site-fonts">
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYlK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYsK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYnK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYmK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYoK-4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYlK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYsK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYnK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYmK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYoK-4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYlK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYsK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYnK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYmK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYoK-4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYlK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYsK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYnK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYmK-4E4Q.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Exo 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/exo2/v26/7cHmv4okm5zmbtYoK-4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwhsk.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwhsk.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwhsk.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwhsk.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
 <style>
 /* Layout: one navy world, top bar with dropdown, hash-routed views; home ends in the newsroom feed.
    Each project view repaints --acc with its own brand color. */
@@ -21,6 +501,7 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box}
+#app{min-height:100vh}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 body{background:var(--navy);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;
@@ -634,6 +1115,21 @@ html[lang="en"] .hero .eyebrow{white-space:nowrap;width:max-content;max-width:no
 
 
 <script>
+__IMAGE_OPTIMIZER__
+let deferredVideoObserver;
+const preparedVideos=new WeakSet();
+function prepareDeferredVideos(){
+ if(!deferredVideoObserver)deferredVideoObserver=new IntersectionObserver(entries=>{
+  for(const entry of entries){if(!entry.isIntersecting)continue;const video=entry.target;
+   if(!video.getAttribute('src')&&video.dataset.videoSrc){video.preload='metadata';video.src=video.dataset.videoSrc;if(video.dataset.videoAutoplay==='true')video.play().catch(()=>{});}
+   deferredVideoObserver.unobserve(video);
+  }
+ },{rootMargin:'150px 0px'});
+ for(const video of document.querySelectorAll('video[data-video-src]')){
+  if(preparedVideos.has(video))continue;preparedVideos.add(video);deferredVideoObserver.observe(video);
+ }
+}
+
 const BOOTSTRAP=__WEBSITE_BOOTSTRAP__;
 const TEST_ICONS=BOOTSTRAP.site.icons;
 const memberPhotos=new Map(Object.entries(BOOTSTRAP.photos));
@@ -671,15 +1167,15 @@ const labelOf=k=>k==="kn"?"KN SPA":P[k].name;
 const camIcon='<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>';
 
 // menu, rail, cards, footer
-$("#menu").innerHTML=ORDER.map(k=>`<a href="${routeUrl(k)}" style="--c:${P[k].c}"><img src="${P[k].logo}" alt=""><b>${esc(P[k].name)}</b><span>${esc(P[k].short)}</span></a>`).join("");
-$("#rail").innerHTML=[...ORDER].reverse().map(k=>`<a href="${routeUrl(k)}" style="--c:${P[k].c}"><b>${esc(P[k].name)}</b><small>${esc(P[k].where)}</small><code>${esc(P[k].alt)}</code></a>`).join("");
-$("#pgrid").innerHTML=ORDER.map(k=>`<a class="pcard" href="${routeUrl(k)}" style="--c:${P[k].c}"><span class="tag">${esc(P[k].tag)}</span><h3 class="pname"><img src="${P[k].logo}" alt="">${esc(P[k].name)}</h3><p>${esc(P[k].short)}</p><img src="${P[k].ill}" alt="" loading="lazy"></a>`).join("");
-$("#fproj").innerHTML=ORDER.map(k=>`<li><a href="${routeUrl(k)}">${esc(P[k].name)}</a></li>`).join("");
+$("#menu").innerHTML=optimizeImageMarkup(ORDER.map(k=>`<a href="${routeUrl(k)}" style="--c:${P[k].c}"><img src="${P[k].logo}" alt=""><b>${esc(P[k].name)}</b><span>${esc(P[k].short)}</span></a>`).join(""));
+$("#rail").innerHTML=optimizeImageMarkup([...ORDER].reverse().map(k=>`<a href="${routeUrl(k)}" style="--c:${P[k].c}"><b>${esc(P[k].name)}</b><small>${esc(P[k].where)}</small><code>${esc(P[k].alt)}</code></a>`).join(""));
+$("#pgrid").innerHTML=optimizeImageMarkup(ORDER.map(k=>`<a class="pcard" href="${routeUrl(k)}" style="--c:${P[k].c}"><span class="tag">${esc(P[k].tag)}</span><h3 class="pname"><img src="${P[k].logo}" alt="">${esc(P[k].name)}</h3><p>${esc(P[k].short)}</p><img src="${P[k].ill}" alt="" loading="lazy"></a>`).join(""));
+$("#fproj").innerHTML=optimizeImageMarkup(ORDER.map(k=>`<li><a href="${routeUrl(k)}">${esc(P[k].name)}</a></li>`).join(""));
 renderContactSocials();
 function renderTeam(){
-$("#team").innerHTML=TEAM.map(g=>`<div class="${g.parent?"subgrp":""}" style="--c:${g.c}"><div class="gt">${P[g.id]?`<img class="gsym" src="${P[g.id].logo}" alt="">`:"<i></i>"}<div>${g.parent?`<p class="label" style="color:var(--c)">${esc(g.parent)}</p>`:""}<h3>${esc(g.g)}</h3>${g.sub?`<p style="color:var(--muted);font-size:15px;margin-top:4px">${esc(g.sub)}</p>`:""}</div></div><div class="tgrid${g.cols===5?" five":""}">${g.people.map(p=>personTile(p,g.c)).join("")}</div></div>`).join("");
+$("#team").innerHTML=optimizeImageMarkup(TEAM.map(g=>`<div class="${g.parent?"subgrp":""}" style="--c:${g.c}"><div class="gt">${P[g.id]?`<img class="gsym" src="${P[g.id].logo}" alt="">`:"<i></i>"}<div>${g.parent?`<p class="label" style="color:var(--c)">${esc(g.parent)}</p>`:""}<h3>${esc(g.g)}</h3>${g.sub?`<p style="color:var(--muted);font-size:15px;margin-top:4px">${esc(g.sub)}</p>`:""}</div></div><div class="tgrid${g.cols===5?" five":""}">${g.people.map(p=>personTile(p,g.c)).join("")}</div></div>`).join(""));
 }
-renderTeam();
+
 
 function profileSocialIcon(link){
   const host=new URL(link.url).hostname.replace(/^www\./,'');
@@ -691,10 +1187,10 @@ function renderPerson(slug){
   const p=PEOPLE[slug],profile=PROFILES[slug];if(!p||!profile){navigateKey("zespol",true);return;}
   const g0=p.roles[0].g;
   const bio=profile.bio[articleLanguage]||profile.bio.pl;
-  $("#v-osoba").innerHTML=`<section class="blk" style="--c:${g0.c};--acc:${g0.c}"><div class="wrap">
+  $("#v-osoba").innerHTML=optimizeImageMarkup(`<section class="blk" style="--c:${g0.c};--acc:${g0.c}"><div class="wrap">
     <a class="back" href="/zespol">← Zespół</a>
     <div class="prof" style="margin-top:32px">
-      ${personPhoto({...p,g:g0})}
+      ${personPhoto({...p,g:g0},true)}
       <div>
         <div style="display:flex;flex-wrap:wrap;gap:8px">${p.roles.map(({g})=>`<span class="chip" style="--c:${g.c}">${esc((g.parent?g.parent+" · ":"")+g.g)}</span>`).join("")}</div>
         <h1>${esc(p.n)}</h1>
@@ -703,12 +1199,18 @@ function renderPerson(slug){
         ${profile.socials.length?`<div class="links profile-socials" data-no-translate>${profile.socials.map(profileSocialIcon).join('')}</div>`:''}
       </div>
     </div>
-  </div></section>`;
+  </div></section>`);
 }
 
-function personPhoto(person){
+function personPhoto(person,profile=false){
   const photo=memberPhotos.get(person.n);
-  if(photo)return `<div class="ph member-photo"><img src="${esc(photo)}" alt="${esc(person.n)}" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>`;
+  if(photo){
+   const firstRow=innerWidth<=620?2:innerWidth<=960?3:5;
+   const onTeam=location.pathname.replace(/\/$/,'')==='/zespol';
+   const eager=profile||(onTeam&&person.g?.id==='zarzad'&&person.g.people.slice(0,firstRow).some(p=>p.slug===person.slug));
+   const priority=profile||(onTeam&&person.g?.id==='zarzad'&&person.g.people[0]?.slug===person.slug);
+   return `<div class="ph member-photo"><img src="${esc(photo)}" alt="${esc(person.n)}" width="400" height="500" sizes="${portraitImageSizes(profile,person.g?.cols===5)}" loading="${eager?'eager':'lazy'}"${priority?' fetchpriority="high"':''} style="width:100%;height:100%;object-fit:cover"></div>`;
+  }
   const groupId=person.g?.id||'';
   const project=groupId==='zarzad'?null:(P[groupId]||P[groupId.replace(/-research$/,'')]||(PEOPLE[person.slug]?.roles||[]).map(({g})=>P[g.id]||P[g.id.replace(/-research$/,'')]).find(Boolean));
   const logo=project?.logo||document.querySelector('.brand img')?.getAttribute('src')||TEST_ICONS.club;
@@ -725,6 +1227,7 @@ const SITE_EN=BOOTSTRAP.translations;
 const siteOriginalText=new WeakMap();
 const siteOriginalAttributes=new WeakMap();
 let siteLanguageObserver=null;
+let appliedSiteLanguage="pl";
 function siteText(value){
   if(articleLanguage!=="en")return value;
   if(Object.prototype.hasOwnProperty.call(SITE_EN,value))return SITE_EN[value];
@@ -735,6 +1238,7 @@ function observeSiteLanguage(){
   if(siteLanguageObserver)siteLanguageObserver.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["alt","title","aria-label","placeholder"]});
 }
 function applySiteLanguage(){
+  if(articleLanguage==="pl"&&appliedSiteLanguage==="pl"){document.documentElement.lang="pl";observeSiteLanguage();return;}
   if(siteLanguageObserver)siteLanguageObserver.disconnect();
   try{
     document.documentElement.lang=articleLanguage;
@@ -765,7 +1269,7 @@ function applySiteLanguage(){
         if(current!==next)element.setAttribute(attribute,next);
       }
     }
-  }finally{observeSiteLanguage();}
+  }finally{appliedSiteLanguage=articleLanguage;observeSiteLanguage();}
 }
 
 function articleView(post){return articleLanguage==="en"&&post.en?{...post,...post.en}:post;}
@@ -785,12 +1289,12 @@ function postCard(p,i,allowBig){
 let filter="all";
 function renderNews(){
   const keys=["all","kn",...ORDER];
-  $("#filters").innerHTML=keys.map(k=>`<button data-f="${k}" aria-pressed="${filter===k}">${k==="all"?"Wszystko":labelOf(k)}</button>`).join("");
+  $("#filters").innerHTML=optimizeImageMarkup(keys.map(k=>`<button data-f="${k}" aria-pressed="${filter===k}">${k==="all"?"Wszystko":labelOf(k)}</button>`).join(""));
   const list=POSTS.filter(p=>filter==="all"||p.p===filter);
-  $("#news").innerHTML=list.length?list.map((p,i)=>postCard(p,i,filter==="all")).join(""):`<p class="lead">Brak wpisów w tej kategorii.</p>`;
+  $("#news").innerHTML=optimizeImageMarkup(list.length?list.map((p,i)=>postCard(p,i,filter==="all")).join(""):`<p class="lead">Brak wpisów w tej kategorii.</p>`);
 }
 $("#filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filter=b.dataset.f;renderNews();});
-renderNews();
+
 
 function renderProject(k){
   const d=P[k], x=X[k], i=ORDER.indexOf(k), nx=ORDER[(i+1)%ORDER.length];
@@ -798,7 +1302,7 @@ function renderProject(k){
   const secs=[["opis","O projekcie"],...(x.research?[["research","Research"]]:[]),["stan","Stan projektu"],["zespol","Zespół"],["galeria","Galeria"],["aktualnosci","Aktualności"]];
   const groups=TEAM.filter(g=>g.id===k||g.id===k+"-research");
   $("#v-projekt").style.setProperty("--acc",d.c);
-  $("#v-projekt").innerHTML=`
+  $("#v-projekt").innerHTML=optimizeImageMarkup(`
   <section class="phero pcenter"><div class="wrap">
     <img class="psym" src="${d.logo}" alt="Symbol projektu ${esc(d.name)}">
     <p class="eyebrow">${esc(d.tag)}</p>
@@ -832,13 +1336,13 @@ function renderProject(k){
     <div class="head"><div><p class="eyebrow">Newsroom</p><h2>Aktualności z projektu</h2></div><a class="btn" href="/aktualnosci">Wszystkie wpisy</a></div>
     <div class="news-grid">${posts.length?posts.map(p=>postCard(p,0,false)).join(""):`<p class="lead">Brak opublikowanych aktualności.</p>`}</div>
     <div style="margin-top:56px"><a class="next" href="${routeUrl(nx)}" style="--c:${P[nx].c}"><span style="color:var(--muted)">Następny projekt</span><b>${P[nx].name} →</b></a></div>
-  </div></section>`;
+  </div></section>`);
 }
 
 function renderArticle(id){
   const stored=POSTS.find(x=>x.id===id);if(!stored){navigateKey("newsroom",true);return;}
   const p=articleView(stored);
-  $("#v-artykul").innerHTML=`<section class="blk" style="--acc:${colorOf(p.p)}"><div class="wrap"><div class="article" lang="${articleLanguage}">
+  $("#v-artykul").innerHTML=optimizeImageMarkup(`<section class="blk" style="--acc:${colorOf(p.p)}"><div class="wrap"><div class="article" lang="${articleLanguage}">
     <a class="back" href="/aktualnosci">&larr; Newsroom</a>
     <div class="meta" style="margin-top:28px;--c:${colorOf(p.p)}"><span class="chip">${labelOf(p.p)}</span><span>${esc(p.date)}</span></div>
     <h1>${esc(p.t)}</h1><p class="lead">${esc(p.x)}</p>
@@ -846,7 +1350,7 @@ function renderArticle(id){
     ${p.html}
     ${p.gallery.length?`<div class="article-gallery">${p.gallery.map((src,i)=>`<a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="${esc(p.t)} - ${i+1}" loading="lazy"></a>`).join("")}</div>`:""}
     ${p.links.length?`<div class="member-links">${p.links.map(link=>`<a class="btn" href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)} &nearr;</a>`).join("")}</div>`:""}
-    </div></div></div></section>`;
+    </div></div></div></section>`);
 }
 
 // router
@@ -903,8 +1407,11 @@ function updatePageTitle(){
 }
 
 function route(){
+  const needsScrollReset=window.scrollX!==0||window.scrollY!==0;
   closePhotoViewer();
   let h=routeKey();
+  if(h==="zespol")renderTeam();
+  if(["start","newsroom","projekty-home"].includes(h))renderNews();
   let view, scrollTo=null;
   if(SIMPLE[h]) view=SIMPLE[h];
   else if(P[h]){renderProject(h);view="v-projekt";}
@@ -917,12 +1424,13 @@ function route(){
   $("#dd").classList.toggle("on",!!P[h]);
   updatePageTitle();
   applyManagedContent();
+  renderManagedMedia();
   requestAnimationFrame(resizeMessageField);
-  const video=document.querySelector("#sec-research video");if(video&&BOOTSTRAP.site.researchVideo)video.src=BOOTSTRAP.site.researchVideo;
+  const video=document.querySelector("#sec-research video");if(video&&BOOTSTRAP.site.researchVideo)video.dataset.videoSrc=BOOTSTRAP.site.researchVideo;prepareDeferredVideos();
   applySiteLanguage();
   closeMenus();
   if(scrollTo){requestAnimationFrame(()=>{const el=document.getElementById(scrollTo);const y=el.getBoundingClientRect().top+scrollY-80;scrollTo&&window.scrollTo({top:y});});}
-  else window.scrollTo({top:0,behavior:"instant"});
+  else if(needsScrollReset)window.scrollTo({top:0,behavior:"instant"});
 }
 // dropdown + burger
 function closeMenus(){ $("#menu").hidden=window.innerWidth>960; $("#dd").classList.remove("open"); $("#ddbtn").setAttribute("aria-expanded","false"); $("#nav").classList.remove("open"); $("#burger").setAttribute("aria-expanded","false"); }
@@ -961,14 +1469,14 @@ function applyManagedContent(){
   for(const item of BOOTSTRAP.site.texts||[]){
     const el=document.querySelector('[data-copy="'+item.id+'"]');
     const value=articleLanguage==='en'?item.en||item.pl:item.pl;
-    if(el&&el.innerHTML!==value)el.innerHTML=value;
+    if(el&&el.innerHTML!==value)el.innerHTML=optimizeImageMarkup(value);
   }
   const email=document.getElementById('mail');if(email)email.textContent=BOOTSTRAP.site.contact.email;
   const address=document.querySelector('.addr dd[data-no-translate]');
-  if(address&&address.innerHTML!==BOOTSTRAP.site.contact.address)address.innerHTML=BOOTSTRAP.site.contact.address;
+  if(address&&address.innerHTML!==BOOTSTRAP.site.contact.address)address.innerHTML=optimizeImageMarkup(BOOTSTRAP.site.contact.address);
 }
 function renderContactSocials(){
-  document.getElementById('socials').innerHTML=SOC.map(([name,handle,url,icon])=>`<a class="soc" href="${esc(url||'/kontakt')}" target="_blank" rel="noopener noreferrer" aria-label="${esc(name)}" title="${esc(name)}"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${icon}</svg><div><b>${esc(name)}</b><span>${esc(handle)}</span></div></a>`).join('');
+  document.getElementById('socials').innerHTML=optimizeImageMarkup(SOC.map(([name,handle,url,icon])=>`<a class="soc" href="${esc(url||'/kontakt')}" target="_blank" rel="noopener noreferrer" aria-label="${esc(name)}" title="${esc(name)}"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${icon}</svg><div><b>${esc(name)}</b><span>${esc(handle)}</span></div></a>`).join(''));
 }
 
 function renderManagedMedia(){
@@ -981,20 +1489,20 @@ function renderManagedMedia(){
   renderContactSocials();
 
   const gallery=document.getElementById('home-gallery');
-  if(gallery)gallery.innerHTML=(BOOTSTRAP.site.homeGallery||[]).map(photo=>`<figure class="${esc(photo.layout||'')}"><img src="${esc(photo.url)}" alt="${esc(articleLanguage==='en'?photo.caption_en||photo.caption_pl:photo.caption_pl)}" loading="lazy"></figure>`).join('');
-  const about=document.querySelector('#v-start .about img');if(about&&BOOTSTRAP.site.homeAboutImage)about.src=BOOTSTRAP.site.homeAboutImage;
+  if(gallery&&["start","newsroom","projekty-home"].includes(routeKey()))gallery.innerHTML=optimizeImageMarkup((BOOTSTRAP.site.homeGallery||[]).map(photo=>`<figure class="${esc(photo.layout||'')}"><img src="${esc(photo.url)}" alt="${esc(articleLanguage==='en'?photo.caption_en||photo.caption_pl:photo.caption_pl)}" loading="lazy"></figure>`).join(''));
+  const about=document.querySelector('#v-start .about img');if(about&&BOOTSTRAP.site.homeAboutImage){const original=BOOTSTRAP.site.homeAboutImage;about.src=cloudinaryImageUrl(original,960);about.srcset=cloudinaryImageSrcset(original);about.setAttribute('data-full-src',original);}
   const partnerList=document.getElementById('partner-list');
-  if(partnerList)partnerList.innerHTML=['partner','support'].map(category=>{
+  if(partnerList&&routeKey()==="partnerzy")partnerList.innerHTML=optimizeImageMarkup(['partner','support'].map(category=>{
     const rows=BOOTSTRAP.partners.filter(row=>row.category===category);if(!rows.length)return '';
     return `<div class="tier"><p class="eyebrow">${category==='support'?'Wsparcie':'Partnerzy'}</p><div class="lgrid">${rows.map(row=>`<a class="partner-card" translate="no" data-no-translate href="${esc(row.url||'/partnerzy')}" target="_blank" rel="noopener noreferrer"><div class="partner-logo${/ncbr|ptak|narodowe centrum bada/i.test(row.name)?' partner-logo-dark':''}"><img src="${esc(row.logo)}" alt="${esc(row.name)}" loading="lazy"></div><span>${esc(row.name)}</span></a>`).join('')}</div></div>`;
-  }).join('');
+  }).join(''));
 }
 function setArticleLanguage(language){
   articleLanguage=language==="en"?"en":"pl";
   updateLanguageToggle();
-  applyManagedContent();renderManagedMedia();renderTeam();
+  applyManagedContent();renderManagedMedia();if(routeKey()==="zespol")renderTeam();
   const x=window.scrollX,y=window.scrollY;
-  renderNews();
+  if(["start","newsroom","projekty-home"].includes(routeKey()))renderNews();
   const hash=routeKey();
   if(hash.startsWith("artykul-"))renderArticle(hash.slice(8));
   else if(P[hash])renderProject(hash);
@@ -1002,7 +1510,7 @@ function setArticleLanguage(language){
   updatePageTitle();
   applyManagedContent();
   requestAnimationFrame(resizeMessageField);
-  const video=document.querySelector("#sec-research video");if(video&&BOOTSTRAP.site.researchVideo)video.src=BOOTSTRAP.site.researchVideo;
+  const video=document.querySelector("#sec-research video");if(video&&BOOTSTRAP.site.researchVideo)video.dataset.videoSrc=BOOTSTRAP.site.researchVideo;prepareDeferredVideos();
   applySiteLanguage();
   window.scrollTo({left:x,top:y,behavior:"instant"});
 }
@@ -1020,6 +1528,8 @@ let contactChallenge;
 const contactForm=document.querySelector('#form');
 const messageField=document.getElementById('f-text');
 function resizeMessageField(){
+  if(!document.getElementById("v-kontakt").classList.contains("on"))return;
+  if(!messageField.value){messageField.style.height="";return;}
   if(!messageField.clientWidth)return;
   messageField.style.height='auto';
   const borders=messageField.offsetHeight-messageField.clientHeight;
@@ -1071,7 +1581,6 @@ document.addEventListener('click',event=>{
 convertLegacyHash();
 if(window.innerWidth<=960)$("#menu").hidden=false;
 Object.assign(SITE_EN,{"Zdj\u0119cie projektu BlueSpark": "Project photo: BlueSpark", "Zdj\u0119cie projektu Snow\u2019s Eye": "Project photo: Snow\u2019s Eye", "Zdj\u0119cie projektu MUSC": "Project photo: MUSC", "Zdj\u0119cie projektu FlySearch": "Project photo: FlySearch", "Zdj\u0119cie projektu Hawk Eye": "Project photo: Hawk Eye"});
-renderManagedMedia();
 route();
 siteLanguageObserver=new MutationObserver(()=>applySiteLanguage());
 applySiteLanguage();
@@ -1080,7 +1589,7 @@ applySiteLanguage();
 const photoSelector='.gal img,.article .body img';
 const photoViewer=document.createElement('dialog');
 photoViewer.id='photo-viewer';photoViewer.setAttribute('data-no-translate','');photoViewer.setAttribute('aria-label','Podgląd zdjęcia');
-photoViewer.innerHTML=`<div class="photo-viewer-toolbar"><button type="button" id="photo-close" autofocus></button></div><div class="photo-viewer-stage"><button type="button" class="photo-step" id="photo-prev">←</button><div class="photo-viewer-image-area"><img id="photo-viewer-img" alt=""></div><button type="button" class="photo-step" id="photo-next">→</button></div><p id="photo-viewer-caption" aria-live="polite"></p>`;
+photoViewer.innerHTML=optimizeImageMarkup(`<div class="photo-viewer-toolbar"><button type="button" id="photo-close" autofocus></button></div><div class="photo-viewer-stage"><button type="button" class="photo-step" id="photo-prev">←</button><div class="photo-viewer-image-area"><img id="photo-viewer-img" alt=""></div><button type="button" class="photo-step" id="photo-next">→</button></div><p id="photo-viewer-caption" aria-live="polite"></p>`);
 document.body.append(photoViewer);
 const viewerImage=photoViewer.querySelector('#photo-viewer-img'),viewerArea=photoViewer.querySelector('.photo-viewer-image-area');
 let viewerPhotos=[],viewerIndex=0,viewerTrigger=null,viewerScrollStyle='';
@@ -1096,7 +1605,7 @@ function preparePhotoControls(){
 }
 function showViewerPhoto(index){
  viewerIndex=(index+viewerPhotos.length)%viewerPhotos.length;const img=viewerPhotos[viewerIndex];
- viewerImage.src=img.getAttribute('src');viewerImage.alt=img.alt||'';
+ viewerImage.src=img.getAttribute('data-full-src')||img.getAttribute('src');viewerImage.alt=img.alt||'';
  photoViewer.querySelector('#photo-viewer-caption').textContent=(img.alt||'')+(viewerPhotos.length>1?' ('+(viewerIndex+1)+' / '+viewerPhotos.length+')':'');
  for(const id of ['photo-prev','photo-next'])photoViewer.querySelector('#'+id).hidden=viewerPhotos.length<2;
  viewerArea.scrollTo(0,0);
