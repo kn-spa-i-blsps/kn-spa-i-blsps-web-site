@@ -1,4 +1,4 @@
-# KN SPA production snapshot — 2026-12-19
+# KN SPA production snapshot — 2026-12-26
 
 Snapshot copied from the live MIMUW server to the Test branch. The website and admin panel run from knspa-web-source; Apache uses gateway.cgi to forward requests to the local Node service. Public media are hosted on Cloudinary.
 
@@ -6,4 +6,6 @@ content-snapshot/ contains current public website data, including published memb
 
 The snapshot includes the mobile language switch, current project wording, editable member profiles and social icons, uniform portrait frames with project/club placeholders, and fitted photo previews inside articles and galleries. Article thumbnails and team portraits keep their usual navigation. Photo previews have arrows and an X close control, without additional zoom.
 
-Performance optimization included: responsive Cloudinary images, original full-screen previews, inline font CSS, lazy view rendering, deferred offscreen video, and stable first-render layout. Live checks verified profiles, language switching, gallery and article previews, video playback and contact textarea. Final Lighthouse: mobile home 93, team 89, project 91, article 93, contact 94; desktop home 100. Team transfer reduced from about 32 MB to 0.64 MB.
+Performance optimization included: responsive Cloudinary images, original full-screen previews, inline font CSS, lazy view rendering and deferred offscreen video. Incremental language handling translates changed subtrees and attributes; full-document translation runs on language changes. Photo controls skip unchanged attributes and initialize only added subtrees.
+
+Release verification 2026-12-26: EN/PL roundtrip on seven routes, mobile navigation, member portraits, profiles, article and gallery previews, original full-screen images, video loading/playback, growing contact textarea, dynamic text/attribute translations, no full-body scans during ordinary navigation or mutations, no observer loop, missing resource HTTP 404, and no browser JavaScript errors.
